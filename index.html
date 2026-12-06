@@ -636,9 +636,12 @@ function rafraichir() {
 
 // --- Lecteur YouTube en haut à droite ---
 var panneauYT = document.createElement("div");
-panneauYT.style.cssText = "position:fixed;top:12px;right:12px;z-index:10;display:none;" +
+
+panneauYT.id = "panneau-yt";
+panneauYT.style.cssText = "position:fixed;top:12px;right:12px;z-index:12;display:none;" +
   "background:rgba(20,20,20,0.92);border:1px solid #444;border-radius:6px;" +
-  "padding:8px;box-shadow:0 2px 6px rgba(0,0,0,.6);width:300px;";
+  "padding:6px;box-shadow:0 2px 6px rgba(0,0,0,.6);width:260px;";
+
 
 var enteteYT = document.createElement("div");
 enteteYT.style.cssText = "display:flex;justify-content:space-between;align-items:center;" +
@@ -675,6 +678,7 @@ iframeYT.allow = "autoplay; encrypted-media";
 iframeYT.allowFullscreen = true;
 panneauYT.appendChild(iframeYT);
 document.body.appendChild(panneauYT);
+rendreDeplacable(panneauYT, enteteYT);
 
 function chargerVideoGroupe(nid) {
   var liste = VIDEOS[nid] || [];
@@ -699,10 +703,10 @@ conteneurGauche.style.cssText = "position:fixed;top:12px;left:12px;z-index:10;" 
   "display:flex;flex-direction:row;align-items:flex-start;gap:6px;max-height:calc(100vh - 24px);";
 document.body.appendChild(conteneurGauche);
 
-// Sous-conteneur qui regroupe la sélection et la boîte d'infos (à gauche du bouton)
+// Sous-conteneur qui regroupe la sélection et la boîte d'infos (à gauche du bouton) //
 var contenuGauche = document.createElement("div");
-contenuGauche.style.cssText = "display:flex;flex-direction:column;gap:8px;" +
-  "width:280px;max-height:calc(100vh - 24px);overflow:hidden;" +
+contenuGauche.style.cssText = "display:flex;flex-direction:column;gap:6px;" +
+  "width:225px;max-height:calc(100vh - 24px);overflow:hidden;" +
   "transition:width 0.25s ease, opacity 0.2s ease;opacity:1;";
 conteneurGauche.appendChild(contenuGauche);
 
@@ -719,7 +723,7 @@ conteneurGauche.appendChild(btnPlier);
 function basculerPanneau(forcerOuvert) {
   panneauOuvert = (typeof forcerOuvert === "boolean") ? forcerOuvert : !panneauOuvert;
   if (panneauOuvert) {
-    contenuGauche.style.width = "280px";
+    contenuGauche.style.width = "225px";
     contenuGauche.style.opacity = "1";
     contenuGauche.style.pointerEvents = "auto";
     btnPlier.textContent = "‹";
@@ -752,6 +756,14 @@ barreLangue.appendChild(btnFr);
 barreLangue.appendChild(document.createTextNode("|"));
 barreLangue.appendChild(btnEn);
 contenuGauche.appendChild(barreLangue);
+
+// --- La barre du haut sert de poignée pour déplacer tout le panneau --- //
+
+var poignéeGauche = document.createElement("span");
+poignéeGauche.textContent = "⋮⋮";
+poignéeGauche.style.cssText = "color:#666;margin-right:auto;letter-spacing:-2px;";
+barreLangue.insertBefore(poignéeGauche, btnFr);
+rendreDeplacable(conteneurGauche, barreLangue);
 
 // --- Menu de sélection des groupes ---
 var panneauSelect = document.createElement("div");
@@ -963,112 +975,112 @@ function basculerPanneauBas(forcerOuvert) {
 }
 btnPlierBas.onclick = function () { basculerPanneauBas(); };
 
-// Texte à gauche, case / sélecteur à droite
-function ajouterControle(parent, inputEl) {
-  var wrap = document.createElement("label");
-  wrap.style.cssText = "display:flex;align-items:center;gap:5px;cursor:pointer;white-space:nowrap;";
-  var spanTxt = document.createElement("span");
-  wrap.appendChild(spanTxt);
-  wrap.appendChild(inputEl);
-  parent.appendChild(wrap);
-  return spanTxt;
+// --- Boutons d'état colorés (1 case par option) ---
+function creerBoutonOption(etatInitial, onToggle) {
+  var btn = document.createElement("button");
+  btn.type = "button";
+  btn.style.cssText = "padding:5px 10px;border-radius:5px;font:12px sans-serif;" +
+    "cursor:pointer;transition:all 0.15s;white-space:nowrap;";
+
+  function majStyle(actif) {
+    btn.style.background = actif ? "#4a3b00" : "#1e1e1e";
+    btn.style.border = actif ? "1px solid #f5c607" : "1px solid #555";
+    btn.style.color = actif ? "#f5c607" : "#aaaaaa";
+    btn.style.fontWeight = actif ? "bold" : "normal";
+  }
+  majStyle(etatInitial);
+
+  btn.onclick = function () {
+    var nouvelEtat = onToggle();
+    majStyle(nouvelEtat);
+    rafraichir();
+  };
+  return btn;
 }
 
-// Deux lignes de réglages
+// --- Curseurs avec valeur affichée ---
+function creerCurseur(parent, min, max, step, valInit, unite, onChange) {
+  var wrap = document.createElement("div");
+  wrap.style.cssText = "display:flex;flex-direction:column;align-items:center;gap:2px;min-width:85px;";
+
+  var entete = document.createElement("div");
+  entete.style.cssText = "display:flex;justify-content:space-between;width:100%;font-size:11px;color:#ccc;gap:4px;";
+  var spanNom = document.createElement("span");
+  var spanVal = document.createElement("span");
+  spanVal.style.color = "#f5c607";
+  spanVal.textContent = valInit + unite;
+  entete.appendChild(spanNom);
+  entete.appendChild(spanVal);
+
+  var slider = document.createElement("input");
+  slider.type = "range";
+  slider.min = min;
+  slider.max = max;
+  slider.step = step;
+  slider.value = valInit;
+  slider.style.cssText = "width:100%;height:4px;accent-color:#f5c607;cursor:pointer;margin:2px 0;";
+  slider.oninput = function () {
+    var v = parseFloat(this.value);
+    spanVal.textContent = v + unite;
+    onChange(v);
+    rafraichir();
+  };
+
+  wrap.appendChild(entete);
+  wrap.appendChild(slider);
+  parent.appendChild(wrap);
+  return spanNom;
+}
+
 function creerLigne() {
   var l = document.createElement("div");
-  l.style.cssText = "display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;";
+  l.style.cssText = "display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;width:100%;";
   barreBas.appendChild(l);
   return l;
 }
-var ligne1 = creerLigne();   // Zoom auto - Noms des groupes - Noms des musiciens - Bulles (%)
-var ligne2 = creerLigne();   // Texte groupes - Texte musiciens - Seuil noms (px)
+var ligne1 = creerLigne();   // 3 boutons d'état
+var ligne2 = creerLigne();   // 4 curseurs
 
-// 1. Case à cocher : Zoom auto
-var chkAuto = document.createElement("input");
-chkAuto.type = "checkbox";
-chkAuto.checked = cfg.autoZoom;
-chkAuto.onchange = function () {
-  cfg.autoZoom = this.checked;
-  rafraichir();
-};
-var lblZoomAuto = ajouterControle(ligne1, chkAuto);
+// 1. Bouton : Zoom auto
+var lblZoomAuto = creerBoutonOption(cfg.autoZoom, function () {
+  cfg.autoZoom = !cfg.autoZoom;
+  return cfg.autoZoom;
+});
+ligne1.appendChild(lblZoomAuto);
 
-// 2. Case à cocher : Noms des groupes sur les bulles
-var chkNomsGroupes = document.createElement("input");
-chkNomsGroupes.type = "checkbox";
-chkNomsGroupes.checked = cfg.afficherNomsGroupes;
-chkNomsGroupes.onchange = function () {
-  cfg.afficherNomsGroupes = this.checked;
-  rafraichir();
-};
-var lblNomsGroupes = ajouterControle(ligne1, chkNomsGroupes);
+// 2. Bouton : Noms des groupes
+var lblNomsGroupes = creerBoutonOption(cfg.afficherNomsGroupes, function () {
+  cfg.afficherNomsGroupes = !cfg.afficherNomsGroupes;
+  return cfg.afficherNomsGroupes;
+});
+ligne1.appendChild(lblNomsGroupes);
 
-// 3. Case à cocher : afficher les noms des musiciens sur les liens
-var chkNomsMusiciens = document.createElement("input");
-chkNomsMusiciens.type = "checkbox";
-chkNomsMusiciens.checked = cfg.afficherNomsMusiciens;
-chkNomsMusiciens.onchange = function () {
-  cfg.afficherNomsMusiciens = this.checked;
-  rafraichir();
-};
-var lblNomsMusiciens = ajouterControle(ligne1, chkNomsMusiciens);
+// 3. Bouton : Noms des musiciens
+var lblNomsMusiciens = creerBoutonOption(cfg.afficherNomsMusiciens, function () {
+  cfg.afficherNomsMusiciens = !cfg.afficherNomsMusiciens;
+  return cfg.afficherNomsMusiciens;
+});
+ligne1.appendChild(lblNomsMusiciens);
 
-// 4. Sélecteur : taille des bulles (%)
-var inpBulle = document.createElement("input");
-inpBulle.type = "number";
-inpBulle.value = 100;
-inpBulle.min = 20;
-inpBulle.max = 300;
-inpBulle.step = 10;
-inpBulle.style.cssText = "width:52px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
-inpBulle.onchange = function () {
-  cfg.multBulle = Math.max(0.1, (parseFloat(this.value) || 100) / 100);
-  rafraichir();
-};
-var lblBulles = ajouterControle(ligne1, inpBulle);
+// 4. Curseur : Taille des bulles (%)
+var lblBulles = creerCurseur(ligne2, 20, 250, 10, 100, "%", function (v) {
+  cfg.multBulle = v / 100;
+});
 
-// 5. Sélecteur : taille du texte des groupes (%)
-var inpTexteGroupes = document.createElement("input");
-inpTexteGroupes.type = "number";
-inpTexteGroupes.value = 100;
-inpTexteGroupes.min = 20;
-inpTexteGroupes.max = 300;
-inpTexteGroupes.step = 10;
-inpTexteGroupes.style.cssText = "width:52px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
-inpTexteGroupes.onchange = function () {
-  cfg.multTexteGroupes = Math.max(0.1, (parseFloat(this.value) || 100) / 100);
-  rafraichir();
-};
-var lblTexteGroupes = ajouterControle(ligne2, inpTexteGroupes);
+// 5. Curseur : Texte des groupes (%)
+var lblTexteGroupes = creerCurseur(ligne2, 20, 250, 10, 100, "%", function (v) {
+  cfg.multTexteGroupes = v / 100;
+});
 
-// 6. Sélecteur : taille du texte des musiciens (%)
-var inpTexteMusiciens = document.createElement("input");
-inpTexteMusiciens.type = "number";
-inpTexteMusiciens.value = 100;
-inpTexteMusiciens.min = 20;
-inpTexteMusiciens.max = 300;
-inpTexteMusiciens.step = 10;
-inpTexteMusiciens.style.cssText = "width:52px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
-inpTexteMusiciens.onchange = function () {
-  cfg.multTexteMusiciens = Math.max(0.1, (parseFloat(this.value) || 100) / 100);
-  rafraichir();
-};
-var lblTexteMusiciens = ajouterControle(ligne2, inpTexteMusiciens);
+// 6. Curseur : Texte des musiciens (%)
+var lblTexteMusiciens = creerCurseur(ligne2, 20, 250, 10, 100, "%", function (v) {
+  cfg.multTexteMusiciens = v / 100;
+});
 
-// 7. Sélecteur : seuil d'apparition des noms (px)
-var inpSeuil = document.createElement("input");
-inpSeuil.type = "number";
-inpSeuil.value = SEUIL;
-inpSeuil.min = 0;
-inpSeuil.max = 100;
-inpSeuil.step = 2;
-inpSeuil.style.cssText = "width:48px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
-inpSeuil.onchange = function () {
-  cfg.seuilTexte = Math.max(0, parseFloat(this.value) || 0);
-  rafraichir();
-};
-var lblSeuil = ajouterControle(ligne2, inpSeuil);
+// 7. Curseur : Seuil d'apparition (px)
+var lblSeuil = creerCurseur(ligne2, 0, 60, 2, SEUIL, "px", function (v) {
+  cfg.seuilTexte = v;
+});
 
 
 // --- Infobulle logo au survol d'un groupe ---
@@ -1134,23 +1146,19 @@ document.body.appendChild(lienAuteur);
 
 // --- Adaptation automatique sur mobile ---
 var styleMobile = document.createElement("style");
+var styleMobile = document.createElement("style");
 styleMobile.textContent =
   "@media (max-width: 768px) {" +
+  "  #panneau-yt { width: 210px !important; }" +
+  "  #panneau-yt iframe { height: 120px !important; }" +
   "  #lien-auteur {" +
-  "    bottom: 8px !important;" +
-  "    right: 8px !important;" +
-  "    font-size: 11px !important;" +
-  "    padding: 4px 8px !important;" +
+  "    bottom: 6px !important; right: 6px !important;" +
+  "    font-size: 10px !important; padding: 3px 6px !important;" +
   "  }" +
   "  #conteneur-bas {" +
-  "    bottom: 40px !important;" +
-  "    width: calc(100vw - 16px) !important;" +
+  "    bottom: 32px !important;" +
+  "    width: calc(100vw - 12px) !important;" +
   "    max-width: none !important;" +
-  "  }" +
-  "  #conteneur-bas > div {" +
-  "    gap: 8px !important;" +
-  "    padding: 6px 8px !important;" +
-  "    font-size: 12px !important;" +
   "  }" +
   "}";
 document.head.appendChild(styleMobile);
@@ -1238,6 +1246,52 @@ if (document.fonts && document.fonts.load) {
   Promise.all(["Inter", "Inter"].map(function (f) { return document.fonts.load('16px "' + f + '"'); }))
     .then(function () { network.redraw(); });
 }
+
+// --- Fonction pour rendre un panneau déplaçable (souris + tactile) ---
+function rendreDeplacable(panneauEl, poigneeEl) {
+  poigneeEl.style.cursor = "move";
+  poigneeEl.style.touchAction = "none";
+  poigneeEl.style.userSelect = "none";
+
+  var debutX = 0, debutY = 0, origLeft = 0, origTop = 0, actif = false;
+
+  function demarrer(e) {
+    if (e.target.tagName === "BUTTON" || e.target.tagName === "SELECT") return;
+    var pt = e.touches ? e.touches[0] : e;
+    var rect = panneauEl.getBoundingClientRect();
+    panneauEl.style.right = "auto";
+    panneauEl.style.bottom = "auto";
+    panneauEl.style.left = rect.left + "px";
+    panneauEl.style.top = rect.top + "px";
+    debutX = pt.clientX;
+    debutY = pt.clientY;
+    origLeft = rect.left;
+    origTop = rect.top;
+    actif = true;
+  }
+
+  function bouger(e) {
+    if (!actif) return;
+    if (e.cancelable) e.preventDefault();
+    var pt = e.touches ? e.touches[0] : e;
+    var rect = panneauEl.getBoundingClientRect();
+    var x = Math.min(Math.max(0, origLeft + pt.clientX - debutX), window.innerWidth - rect.width);
+    var y = Math.min(Math.max(0, origTop + pt.clientY - debutY), window.innerHeight - rect.height);
+    panneauEl.style.left = x + "px";
+    panneauEl.style.top = y + "px";
+  }
+
+  function arreter() { actif = false; }
+
+  poigneeEl.addEventListener("mousedown", demarrer);
+  document.addEventListener("mousemove", bouger);
+  document.addEventListener("mouseup", arreter);
+
+  poigneeEl.addEventListener("touchstart", demarrer, {passive: true});
+  document.addEventListener("touchmove", bouger, {passive: false});
+  document.addEventListener("touchend", arreter);
+}
+
 </script>
 
 </body>
