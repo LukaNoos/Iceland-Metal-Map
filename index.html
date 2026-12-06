@@ -355,18 +355,95 @@ var TEXTE_SURVOL = "#f5c607";   // Couleur au survol (nœud ou lien + éléments
 var TEXTE_CLIC   = "#ff0000";   // Couleur au clic (groupe ou musicien + éléments liés)
 var CONTOUR = 6;
 var LOGOS = {"7680": "https://metal-archives.com/images/7/6/8/0/7680_logo.jpg", "35841": "", "3540317699": "https://metal-archives.com/images/3/5/4/0/3540317699_logo.png", "3540384774": "https://metal-archives.com/images/3/5/4/0/3540384774_logo.jpg", "3540350470": "https://metal-archives.com/images/3/5/4/0/3540350470_logo.jpg", "3540394507": "https://metal-archives.com/images/3/5/4/0/3540394507_logo.jpg", "3540425739": "https://metal-archives.com/images/3/5/4/0/3540425739_logo.png", "3540561937": "https://metal-archives.com/images/3/5/4/0/3540561937_logo.jpg", "3540513301": "https://metal-archives.com/images/3/5/4/0/3540513301_logo.jpg", "3540412438": "https://metal-archives.com/images/3/5/4/0/3540412438_logo.png", "3540379671": "https://metal-archives.com/images/3/5/4/0/3540379671_logo.png", "35349": "https://metal-archives.com/images/3/5/3/4/35349_logo.png", "3540568089": "", "6169": "", "3540557849": "", "3540496412": "https://metal-archives.com/images/3/5/4/0/3540496412_logo.jpg", "3540268061": "https://metal-archives.com/images/3/5/4/0/3540268061_logo.jpg", "3540512801": "https://metal-archives.com/images/3/5/4/0/3540512801_logo.jpg", "3540456482": "https://metal-archives.com/images/3/5/4/0/3540456482_logo.jpg", "3540485667": "https://metal-archives.com/images/3/5/4/0/3540485667_logo.jpg", "3540443171": "https://metal-archives.com/images/3/5/4/0/3540443171_logo.jpg", "3540344872": "https://metal-archives.com/images/3/5/4/0/3540344872_logo.jpg", "3540400168": "https://metal-archives.com/images/3/5/4/0/3540400168_logo.jpg", "3540439595": "https://metal-archives.com/images/3/5/4/0/3540439595_logo.jpg", "3540411950": "https://metal-archives.com/images/3/5/4/0/3540411950_logo.jpg", "3540523567": "https://metal-archives.com/images/3/5/4/0/3540523567_logo.png", "3540397615": "", "22065": "https://metal-archives.com/images/2/2/0/6/22065_logo.jpg", "3540346938": "https://metal-archives.com/images/3/5/4/0/3540346938_logo.jpg", "3540478529": "https://metal-archives.com/images/3/5/4/0/3540478529_logo.jpg", "3540347460": "https://metal-archives.com/images/3/5/4/0/3540347460_logo.jpg", "3540350534": "https://metal-archives.com/images/3/5/4/0/3540350534_logo.jpg", "3540440134": "https://metal-archives.com/images/3/5/4/0/3540440134_logo.jpg", "3540262987": "https://metal-archives.com/images/3/5/4/0/3540262987_logo.jpg", "3540569676": "https://metal-archives.com/images/3/5/4/0/3540569676_logo.jpg", "3540330578": "https://metal-archives.com/images/3/5/4/0/3540330578_logo.jpg", "3540479068": "https://metal-archives.com/images/3/5/4/0/3540479068_logo.png", "12384": "https://metal-archives.com/images/1/2/3/8/12384_logo.jpg", "3540452963": "https://metal-archives.com/images/3/5/4/0/3540452963_logo.jpg", "3540384361": "https://metal-archives.com/images/3/5/4/0/3540384361_logo.jpg", "3540530801": "https://metal-archives.com/images/3/5/4/0/3540530801_logo.jpg", "3540387442": "https://metal-archives.com/images/3/5/4/0/3540387442_logo.jpg", "3540523126": "https://metal-archives.com/images/3/5/4/0/3540523126_logo.jpg", "3540557434": "https://metal-archives.com/images/3/5/4/0/3540557434_logo.jpg", "3540557435": "", "3540351612": "https://metal-archives.com/images/3/5/4/0/3540351612_logo.jpg", "3540449407": "https://metal-archives.com/images/3/5/4/0/3540449407_logo.jpg", "3540531839": "https://metal-archives.com/images/3/5/4/0/3540531839_logo.jpg", "3540484228": "https://metal-archives.com/images/3/5/4/0/3540484228_logo.jpg", "3540450438": "https://metal-archives.com/images/3/5/4/0/3540450438_logo.jpg", "3540397704": "https://metal-archives.com/images/3/5/4/0/3540397704_logo.jpg", "3540466827": "https://metal-archives.com/images/3/5/4/0/3540466827_logo.jpg", "3213": "https://metal-archives.com/images/3/2/1/3/3213_logo.jpg", "3540564111": "https://metal-archives.com/images/3/5/4/0/3540564111_logo.png", "3540383888": "https://metal-archives.com/images/3/5/4/0/3540383888_logo.jpg", "3540385937": "https://metal-archives.com/images/3/5/4/0/3540385937_logo.jpg", "3540331153": "https://metal-archives.com/images/3/5/4/0/3540331153_logo.jpg", "3540333204": "https://metal-archives.com/images/3/5/4/0/3540333204_logo.jpg", "3540443284": "https://metal-archives.com/images/3/5/4/0/3540443284_logo.jpg", "3540511894": "https://metal-archives.com/images/3/5/4/0/3540511894_logo.jpg", "3540499604": "", "3540378264": "https://metal-archives.com/images/3/5/4/0/3540378264_logo.jpg", "12442": "https://metal-archives.com/images/1/2/4/4/12442_logo.jpg", "38554": "https://metal-archives.com/images/3/8/5/5/38554_logo.jpg", "3540429466": "", "4765": "https://metal-archives.com/images/4/7/6/5/4765_logo.jpg", "3540494494": "https://metal-archives.com/images/3/5/4/0/3540494494_logo.jpg", "6303": "https://metal-archives.com/images/6/3/0/3/6303_logo.jpg", "3540477090": "https://metal-archives.com/images/3/5/4/0/3540477090_logo.png", "3540449955": "", "91301": "https://metal-archives.com/images/9/1/3/0/91301_logo.png", "115366": "https://metal-archives.com/images/1/1/5/3/115366_logo.jpg", "42151": "", "17578": "", "19114": "https://metal-archives.com/images/1/9/1/1/19114_logo.gif", "3540374700": "https://metal-archives.com/images/3/5/4/0/3540374700_logo.png", "25773": "", "3540314287": "https://metal-archives.com/images/3/5/4/0/3540314287_logo.jpg", "3540436656": "https://metal-archives.com/images/3/5/4/0/3540436656_logo.jpg", "3540407990": "https://metal-archives.com/images/3/5/4/0/3540407990_logo.jpg", "27831": "https://metal-archives.com/images/2/7/8/3/27831_logo.jpg", "3540459705": "https://metal-archives.com/images/3/5/4/0/3540459705_logo.jpg", "3540417730": "https://metal-archives.com/images/3/5/4/0/3540417730_logo.png", "3540392140": "https://metal-archives.com/images/3/5/4/0/3540392140_logo.jpg", "3540332242": "https://metal-archives.com/images/3/5/4/0/3540332242_logo.jpg", "15058": "https://metal-archives.com/images/1/5/0/5/15058_logo.jpg", "39124": "https://metal-archives.com/images/3/9/1/2/39124_logo.jpg", "3540561622": "https://metal-archives.com/images/3/5/4/0/3540561622_logo.jpg", "3540495574": "https://metal-archives.com/images/3/5/4/0/3540495574_logo.png", "3540551386": "", "7387": "", "3540561116": "https://metal-archives.com/images/3/5/4/0/3540561116_logo.png", "21728": "https://metal-archives.com/images/2/1/7/2/21728_logo.jpg", "5857": "", "3540587745": "https://metal-archives.com/images/3/5/4/0/3540587745_logo.jpg", "3540592867": "https://metal-archives.com/images/3/5/4/0/3540592867_logo.png", "3540488420": "https://metal-archives.com/images/3/5/4/0/3540488420_logo.png", "3540295908": "https://metal-archives.com/images/3/5/4/0/3540295908_logo.jpg", "3540445417": "https://metal-archives.com/images/3/5/4/0/3540445417_logo.jpg", "3540483818": "https://metal-archives.com/images/3/5/4/0/3540483818_logo.jpg", "77548": "https://metal-archives.com/images/7/7/5/4/77548_logo.gif", "3540461808": "https://metal-archives.com/images/3/5/4/0/3540461808_logo.png", "3540465394": "https://metal-archives.com/images/3/5/4/0/3540465394_logo.jpg", "3540381426": "", "3540407028": "https://metal-archives.com/images/3/5/4/0/3540407028_logo.jpg", "3540340980": "https://metal-archives.com/images/3/5/4/0/3540340980_logo.jpg", "3540318962": "https://metal-archives.com/images/3/5/4/0/3540318962_logo.jpg", "3540468986": "https://metal-archives.com/images/3/5/4/0/3540468986_logo.png", "3540520700": "https://metal-archives.com/images/3/5/4/0/3540520700_logo.jpg", "3540542205": "https://metal-archives.com/images/3/5/4/0/3540542205_logo.jpg", "3540585727": "https://metal-archives.com/images/3/5/4/0/3540585727_logo.jpg", "3540454656": "https://metal-archives.com/images/3/5/4/0/3540454656_logo.jpg", "3540411658": "https://metal-archives.com/images/3/5/4/0/3540411658_logo.jpg", "3540363021": "", "3540379405": "https://metal-archives.com/images/3/5/4/0/3540379405_logo.jpg", "3540409613": "https://metal-archives.com/images/3/5/4/0/3540409613_logo.jpg", "3540535569": "https://metal-archives.com/images/3/5/4/0/3540535569_logo.jpg", "3540423442": "https://metal-archives.com/images/3/5/4/0/3540423442_logo.jpg", "3540271379": "https://metal-archives.com/images/3/5/4/0/3540271379_logo.jpg", "3540495635": "https://metal-archives.com/images/3/5/4/0/3540495635_logo.png", "3540498200": "https://metal-archives.com/images/3/5/4/0/3540498200_logo.jpg", "3540406041": "https://metal-archives.com/images/3/5/4/0/3540406041_logo.jpg", "3540580121": "https://metal-archives.com/images/3/5/4/0/3540580121_logo.png", "3540572957": "https://metal-archives.com/images/3/5/4/0/3540572957_logo.jpg", "3540584734": "https://metal-archives.com/images/3/5/4/0/3540584734_logo.jpg", "3540444959": "https://metal-archives.com/images/3/5/4/0/3540444959_logo.jpg", "3540461344": "https://metal-archives.com/images/3/5/4/0/3540461344_logo.png", "3540448547": "https://metal-archives.com/images/3/5/4/0/3540448547_logo.png", "3540505895": "https://metal-archives.com/images/3/5/4/0/3540505895_logo.jpg", "3540506929": "https://metal-archives.com/images/3/5/4/0/3540506929_logo.jpg", "3540481842": "https://metal-archives.com/images/3/5/4/0/3540481842_logo.jpg", "97083": "https://metal-archives.com/images/9/7/0/8/97083_logo.jpg", "3540319549": "https://metal-archives.com/images/3/5/4/0/3540319549_logo.jpg", "3540475710": "https://metal-archives.com/images/3/5/4/0/3540475710_logo.jpg", "102211": "https://metal-archives.com/images/1/0/2/2/102211_logo.jpg", "3540261194": "https://metal-archives.com/images/3/5/4/0/3540261194_logo.jpg", "27979": "https://metal-archives.com/images/2/7/9/7/27979_logo.jpg", "3540386636": "https://metal-archives.com/images/3/5/4/0/3540386636_logo.png", "3540405067": "https://metal-archives.com/images/3/5/4/0/3540405067_logo.jpg", "3540511570": "https://metal-archives.com/images/3/5/4/0/3540511570_logo.jpg", "3540377944": "https://metal-archives.com/images/3/5/4/0/3540377944_logo.png", "3540421977": "https://metal-archives.com/images/3/5/4/0/3540421977_logo.jpg", "3540535133": "", "3540575585": "https://metal-archives.com/images/3/5/4/0/3540575585_logo.jpg", "94052": "https://metal-archives.com/images/9/4/0/5/94052_logo.jpg", "16229": "https://metal-archives.com/images/1/6/2/2/16229_logo.jpg", "3540290406": "https://metal-archives.com/images/3/5/4/0/3540290406_logo.jpg", "3540343656": "https://metal-archives.com/images/3/5/4/0/3540343656_logo.jpg", "3540365167": "https://metal-archives.com/images/3/5/4/0/3540365167_logo.jpg", "3540446583": "https://metal-archives.com/images/3/5/4/0/3540446583_logo.jpg", "3540414328": "https://metal-archives.com/images/3/5/4/0/3540414328_logo.png", "3540495737": "https://metal-archives.com/images/3/5/4/0/3540495737_logo.jpg", "3540390787": "https://metal-archives.com/images/3/5/4/0/3540390787_logo.jpg", "3540504964": "https://metal-archives.com/images/3/5/4/0/3540504964_logo.jpg", "3540574597": "https://metal-archives.com/images/3/5/4/0/3540574597_logo.jpg", "76684": "https://metal-archives.com/images/7/6/6/8/76684_logo.jpg", "84878": "https://metal-archives.com/images/8/4/8/7/84878_logo.jpg", "129423": "https://metal-archives.com/images/1/2/9/4/129423_logo.jpg", "3540440464": "https://metal-archives.com/images/3/5/4/0/3540440464_logo.jpg", "3540514193": "https://metal-archives.com/images/3/5/4/0/3540514193_logo.png", "85906": "", "3540439952": "", "3540269967": "https://metal-archives.com/images/3/5/4/0/3540269967_logo.jpg", "3540376981": "https://metal-archives.com/images/3/5/4/0/3540376981_logo.jpg", "3540474769": "https://metal-archives.com/images/3/5/4/0/3540474769_logo.jpg", "3540480919": "https://metal-archives.com/images/3/5/4/0/3540480919_logo.jpg", "3540448152": "https://metal-archives.com/images/3/5/4/0/3540448152_logo.jpg", "76699": "https://metal-archives.com/images/7/6/6/9/76699_logo.jpg", "3540583840": "https://metal-archives.com/images/3/5/4/0/3540583840_logo.jpg", "3540510117": "https://metal-archives.com/images/3/5/4/0/3540510117_logo.jpg", "3540340651": "https://metal-archives.com/images/3/5/4/0/3540340651_logo.png", "16813": "", "3540382638": "https://metal-archives.com/images/3/5/4/0/3540382638_logo.jpg", "3540469679": "https://metal-archives.com/images/3/5/4/0/3540469679_logo.jpg", "3540511661": "https://metal-archives.com/images/3/5/4/0/3540511661_logo.png", "3540479409": "https://metal-archives.com/images/3/5/4/0/3540479409_logo.png", "3540317106": "https://metal-archives.com/images/3/5/4/0/3540317106_logo.jpg", "3540552115": "https://metal-archives.com/images/3/5/4/0/3540552115_logo.jpg", "3540511663": "https://metal-archives.com/images/3/5/4/0/3540511663_logo.jpg", "3540511662": "https://metal-archives.com/images/3/5/4/0/3540511662_logo.jpg", "3540406701": "https://metal-archives.com/images/3/5/4/0/3540406701_logo.jpg", "3540519351": "https://metal-archives.com/images/3/5/4/0/3540519351_logo.jpg", "3540322233": "https://metal-archives.com/images/3/5/4/0/3540322233_logo.jpg", "3540498365": "", "3540512708": "https://metal-archives.com/images/3/5/4/0/3540512708_logo.jpg", "3540258249": "https://metal-archives.com/images/3/5/4/0/3540258249_logo.jpg", "3540303310": "https://metal-archives.com/images/3/5/4/0/3540303310_logo.gif", "3540461007": "https://metal-archives.com/images/3/5/4/0/3540461007_logo.jpg", "3540464081": "https://metal-archives.com/images/3/5/4/0/3540464081_logo.jpg", "6101": "https://metal-archives.com/images/6/1/0/1/6101_logo.jpg", "6102": "https://metal-archives.com/images/6/1/0/2/6102_logo.jpg", "6104": "https://metal-archives.com/images/6/1/0/4/6104_logo.jpg", "6105": "https://metal-archives.com/images/6/1/0/5/6105_logo.jpg", "120284": "", "3540494812": "https://metal-archives.com/images/3/5/4/0/3540494812_logo.jpg", "23521": "", "78819": "", "23526": "https://metal-archives.com/images/2/3/5/2/23526_logo.jpg", "3540562408": "https://metal-archives.com/images/3/5/4/0/3540562408_logo.jpg", "87530": "https://metal-archives.com/images/8/7/5/3/87530_logo.jpg", "3540416492": "https://metal-archives.com/images/3/5/4/0/3540416492_logo.jpg", "3540390892": "https://metal-archives.com/images/3/5/4/0/3540390892_logo.png", "3540507631": "https://metal-archives.com/images/3/5/4/0/3540507631_logo.jpg", "115698": "https://metal-archives.com/images/1/1/5/6/115698_logo.jpg", "3540563957": "https://metal-archives.com/images/3/5/4/0/3540563957_logo.jpg", "3540503031": "https://metal-archives.com/images/3/5/4/0/3540503031_logo.jpg", "3540547068": "https://metal-archives.com/images/3/5/4/0/3540547068_logo.jpg", "3540479485": "https://metal-archives.com/images/3/5/4/0/3540479485_logo.jpg"};
-var VIDEOS = {"7680": ["_6q1PXE4XXc", "zLMp9xlCwLs", "x1sSw4DXQH0"], "35841": ["uQiZbx-an_Q", "9cOLURNGDic", "oM0EAantKrA"], "3540317699": ["kKrs3aI7zaI", "wB_QpTFi2nU", "mHno0GlSk6E"], "3540384774": ["E0gabNSnUSM", "Wof1dSX-G2o", "SZtvV6E3M2E"], "3540350470": ["UoCzS-Nd1MI"], "3540394507": ["oAemHtMHYU0", "lK97RVJhofM", "4nptTEBsGOI"], "3540425739": ["RF8U6gwdXFw", "mCgAxHdeufg", "02n-_hKS17A"], "3540561937": ["NRQxXLoS-u8", "JPl-vNIv0DU"], "3540513301": ["UMS6gPXp5TI", "xBC3-laZhhw", "2gUiIp2S504"], "3540412438": ["BH8OLSTJCts", "J2H7aCIJ-b8", "A5OzS_fb4vE"], "3540379671": ["jd2nCXS07Ps", "vHZDTGiWOoE", "Pycmd_zWOpI"], "35349": ["LExft-hRZUE", "20tqsxBfLfY", "Gw7EosmskZc"], "3540568089": ["_O5l7-PiO8o", "jUgAlsr0hPo"], "6169": ["fTUeeyrb4_Q", "5q8QXeHwnho", "yAyFyEFoZvs"], "3540557849": ["cxZ5g7AYY60", "FRAyFjgJBP4"], "3540496412": ["6abthKrI_z4", "fh-W3ZbQ_Qo", "xVS3wEniefQ"], "3540268061": ["r9hf1OJFHYQ", "GmvTjjBSZWU", "4HK0qPZn4ao"], "3540512801": ["sv6GTnhyjZw", "JvGExmIMKZ0", "aCwNzSSJfUg"], "3540456482": ["tMnzBvJdRsU", "SfYyFdojgwc", "0tZyxljeA7M"], "3540485667": ["oLXP_rCYylk", "hQ_ICregRSk", "_B1tjeMVf8E"], "3540443171": ["JUQCx6vs97k", "R3gM4GrQM34", "YjyjDH1RLD8"], "3540344872": [], "3540400168": ["H6K8-8z6AnI", "N4NMC-KIa44", "9kg11RBjMVA"], "3540439595": ["uQiZbx-an_Q", "kw52VbhqHdQ", "exTr2GdTfWk"], "3540411950": ["jSBhQDcY5WE", "-k9__zDTWlo", "cZoS2-SwluU"], "3540523567": ["7wevJuChJMw"], "3540397615": ["JU0DUk1bhCk", "yWkKbntBcpc", "83uTnkoFlsc"], "22065": ["1JNL85tjVdY", "QZCfai_tIE4", "9kg11RBjMVA"], "3540346938": ["dENCjBq-qAA", "8_lsa3swdyE"], "3540478529": ["1D4wXxFyE-8", "TnLGasCNORg", "CeR8FqUdVq4"], "3540347460": ["83jdLpItgb8", "wFi_3o6bjpo", "Ik9ZXJH6xIc"], "3540350534": ["OlhumtJGXLw", "0fMmcWDjZDA", "pWZLfOzhEQg"], "3540440134": ["b482UvRG8xo", "NlZLstlKQvA", "fQuj8swjxps"], "3540262987": ["lPJMwaflzYI", "1YDXWJpOLU8", "AIgFgUKCcUM"], "3540569676": ["o8dVVq9kboQ", "WYubYpo37hY", "5RcDCkk6J4g"], "3540330578": ["G2JOePy15ic", "YUuT0o8ukWg", "3QnBFiDb6gk"], "3540479068": ["nc4lUGIAXL0", "i72iBfzwVhY", "nUdvJB1aQ2s"], "12384": ["8TFD6AMacg0", "ZOG3jfJ9OVg", "Wii6mmKBZro"], "3540452963": ["yDWZ36MHXls", "_CY8RQZHKYo", "wQjMdqU2MS8"], "3540384361": ["OMkGE5OSTsg", "noL6wWhkHJA", "9gyQ5mhcgPs"], "3540530801": ["p5_a61OPVCo", "YmpkcviwDFE", "ecU9miIWAFw"], "3540387442": ["BL4HLt3uhW0", "rYzzbt_c-Yc", "nUsq65OK4-I"], "3540523126": ["SwzroYHwtvQ", "LOjhrIpuC_k", "zb8pXGZkTDY"], "3540557434": ["OeXByR9jSCU"], "3540557435": [], "3540351612": ["qDwLSdaONKk", "1I1Wc3wxHgA", "TATVVn5epnk"], "3540449407": ["is5mWsh99tE", "opwYkJCDzvo", "din0NI6kkP8"], "3540531839": [], "3540484228": ["Qm7I84nizBI", "dRQwai-rPPI", "IakDItZ7f7Q"], "3540450438": ["TLWObpevLEM", "4ag2_0f80lw", "7nSnovSdRqQ"], "3540397704": ["OMtvDDnbVv0", "J_1DN5u8oPY", "R3gM4GrQM34"], "3540466827": ["opwYkJCDzvo", "C3VvYJn9aHA", "m0ccN3yLb-w"], "3213": ["A6j7mUxGz20", "F6HKNkRUg_g", "qlDOokjBApo"], "3540564111": ["ODyXTZnI9LQ", "6qfORupzU5s", "VaSAoLe-Fh4"], "3540383888": ["PnZKmEGvYWo", "Zivq9nn_JFg", "YGqjdozcDXc"], "3540385937": ["GPNOoF3Bk7w", "76uqtti6BJQ", "O6IxXDRREMQ"], "3540331153": [], "3540333204": ["QxjOauMTlvY", "qqr4qXuY6EI", "V2aPx4KPkkY"], "3540443284": ["txwchf2nnv8", "_GtuLPljT8Y", "K0KTS2ArbPY"], "3540511894": ["SNJsoqAipSE", "0y5KxYqqpyE", "ipEQLW-wT6g"], "3540499604": ["Xpd2IJhC8vs", "FIYAGsK-tUA", "psdA20Adgic"], "3540378264": ["lOfI6mHxG4s", "Zbyg2NJoLI8", "jEr3jpt2uXc"], "12442": ["G2JOePy15ic", "Ls8cMOYfwfU", "hjNJLMCDKOY"], "38554": ["izLsWcaesmo", "m5kZtODDb_4", "TMh7s46u35E"], "3540429466": ["mNwqQRcd67k", "a-s2Vh7IHcY", "F9_vq9cWKK8"], "4765": ["igBrtRCPlZU", "pL5osbX8hJ0", "YEFfkonKnx8"], "3540494494": [], "6303": ["O89O26OiQZw", "FXn_kKYfQrE", "N9wBzXtiWno"], "3540477090": ["r93pkX7qz8I", "rC-4FxFIOtA", "tHvJryDg-mg"], "3540449955": ["s08lW4CPI0k", "sCgby6iftHg", "0gYihsMUa3A"], "91301": ["-k9__zDTWlo", "jSBhQDcY5WE", "cZoS2-SwluU"], "115366": ["G3ghoCreLD8", "llsfVR_vI5Q", "NQGEYJWFRB4"], "42151": [], "17578": ["-SmuziSqxJU", "Z7jnTsFiwlg", "UXq4HLDlros"], "19114": ["AUyf1XjSgUo", "DJuww_YtAzM", "heWEE3if_PQ"], "3540374700": ["NF7PfVBEb2o", "tzqeGpuLeoI", "Xpd2IJhC8vs"], "25773": ["y9HiHQyJ2u4", "iuP56ALmKZw", "dAT7YcsJ5H4"], "3540314287": ["Ymlm2iEy5_Q", "c4RSshJdNEw", "ntzpXrr27Ww"], "3540436656": ["-R1gyTPHTS0", "Clnl9u6cVQo", "HYc2Ajos-ds"], "3540407990": ["ea7bM7PXr4U", "ps5OXDbJn8Y", "Bqki34Oqcz4"], "27831": [], "3540459705": ["y5lkWEJ1fU8", "qZk6lUp6Jc8", "d9QMQr_Hh8Y"], "3540417730": ["phIMDCjenso", "12D4ODX2_fI", "-WipQ0p9DOA"], "3540392140": ["op_1nA7VDKc", "cs5W4duo-1o", "RxWW5VqnFrw"], "3540332242": ["FXn_kKYfQrE", "187jTd8fO88", "Zbyg2NJoLI8"], "15058": ["4vcycq0i_A4", "OP1Q9QGkPlo", "3glMy7Q0m7g"], "39124": ["qZk6lUp6Jc8"], "3540561622": ["QioE4oJHusk", "xsgz69IIWgA", "CzK2PUx4f_M"], "3540495574": ["F-xwcfRGk98", "47iTmntHhG8", "jbez7wPYIY0"], "3540551386": [], "7387": ["F27cAjmbD0Y", "BhxH3gFAFUI", "9QDbqVnEjrU"], "3540561116": ["O05QPPY8BaI", "3JWMeBmeHLQ", "ClV2n2ltEhc"], "21728": ["fdVVrU07G2k", "el5K1WYmbKw", "RI_zGa32vHE"], "5857": ["-ii3OARTOO8", "5Vn53EFI9gs", "btL_jzEnZNw"], "3540587745": [], "3540592867": [], "3540488420": ["_fAg7Qk79wA", "-qJwU8H8UqQ", "sUtxSn3teYI"], "3540295908": ["9o-mGY8_rLI", "VSKIKIqmojo", "FqT1SyF6ScU"], "3540445417": ["EEMxs8RWbDk", "kYuw5Lr2sdk", "weTAEtcsK3M"], "3540483818": ["is5mWsh99tE", "Wpo1UOUR0FA", "DxTJcdrPhUU"], "77548": ["Ymlm2iEy5_Q", "Zjzzqm5PbVY", "yiIQdE9X3_0"], "3540461808": ["qNnkVZEjam8", "eW2DWDVja7Y", "cJF6-NCAGDI"], "3540465394": ["eW2DWDVja7Y", "uSTyacF0-uw", "QV0VQuZKics"], "3540381426": ["sxGbSaT9y2s", "fhtbGKI_3U4", "1I1Wc3wxHgA"], "3540407028": ["rbgbeWL9J2Q", "oTmhgnRcB4Y", "TEOoJjGbYB0"], "3540340980": ["OAr1PtcCvm8", "00v7w5NgIFI", "adluoGgRYUo"], "3540318962": ["yAyFyEFoZvs", "Gve33ctPskA", "02sroZqq12I"], "3540468986": ["3QnBFiDb6gk", "3SGE6eTVNT8", "WKOFTGnMRbA"], "3540520700": ["SwzroYHwtvQ", "uiBgIdeJPME", "28rdXxkUfhQ"], "3540542205": ["-3JLefRMBWw", "0jIa_-LOdX8"], "3540585727": [], "3540454656": ["wV6DcOGWg1g", "zQYg5OIOUTQ", "Rt_MzU7LGqE"], "3540411658": ["83uTnkoFlsc", "Ihd2-0eoB5U", "-SmuziSqxJU"], "3540363021": ["xnRZ_J0zFTk", "REFQeIiAXXo", "L3EDmKAPe8s"], "3540379405": ["kpLdk_nJ9DA", "_CYm7u4sPLQ", "Ww66tfqZdfY"], "3540409613": ["bKCwfZE1Vxw", "YWEk6-iA8FA", "U_SLL3-NEMM"], "3540535569": ["G6hCjGHwPl0", "-m2KfynHrTg", "BFS2f2oTUtw"], "3540423442": ["hdIFg-aGHPI", "fGzNW0TmNDk", "9zAqU87BaFc"], "3540271379": ["Y0Mpqf9uOCs", "tGzr1mjH1D0", "1hrUGcPgvWc"], "3540495635": ["NJSJZCBCa8E"], "3540498200": [], "3540406041": ["kSd69FSZyz4", "n6cNvhHXHsE", "yfsHaEMpX48"], "3540580121": ["Af2FcGa_CoM"], "3540572957": [], "3540584734": ["O4HsM6A1aF0"], "3540444959": ["03JYY5MlRqE", "X7KqqGRe8-I", "2hkfORSTc_g"], "3540461344": ["ik8e17DavyQ", "PFfacxDOSc4", "3KnK8LiIPvY"], "3540448547": ["TQCE5CHtVUg", "6CTFguZvv-M", "qnzlqF5GVRQ"], "3540505895": [], "3540506929": ["Jy19qHQgttA", "5ZA7i-EwoPw"], "3540481842": ["S-LtSEmTBkU", "lK97RVJhofM", "_os-UH2xw2A"], "97083": ["JlJpjrAuFsU", "-SmuziSqxJU", "z4tfpzx2nKs"], "3540319549": ["xPYCYFwqBbQ", "2lnd1B05X2U", "jONJJuTA8gc"], "3540475710": ["8zQtuUamLZk", "1KjnCmS5QBY", "TR2yUloHx9s"], "102211": ["3VnYaRCaI-A", "o7VRggxtBXk", "kpLdk_nJ9DA"], "3540261194": ["kZb1vt4AsDU", "6lkkcbJDT80", "8E9IBOjkL5I"], "27979": ["ih6QuULLsKs", "sY16zMMs0h0", "Vlt7e2QJo_g"], "3540386636": ["vAlvsARKDiQ", "KA8pSyULtG0", "LdYFf0648GQ"], "3540405067": ["_GtuLPljT8Y", "H07raLVfkIE", "RASvuza3VXw"], "3540511570": [], "3540377944": ["l9UKNe7crp0", "M7m8ewbGvGA", "X0gFUiXhMb0"], "3540421977": ["bDxcREb_Ba0", "4kkamku-lkY", "-G6nJbMuCVI"], "3540535133": ["WY2XKc5R3LM", "QH4jrLL-sS4", "K41ChMeJfHE"], "3540575585": ["wTfzWbRtA3Y", "rP320kRpbf0", "FV-PGuvHt4U"], "94052": ["b382_mOoMmc", "vFrMGj51_tY", "4_KUEA4XZrc"], "16229": ["WThwQ294VmA", "1QCNoZgh-Bg", "sf7h5QN-hC8"], "3540290406": ["VHziYb55JMM", "k83k8PhPMD0", "vcZyUDJyJlI"], "3540343656": ["259KDN2vQdE", "1erv46zwnHs", "B8-f9PqnnQE"], "3540365167": ["BAj8Nus0R9Q", "9kqs3Yi1N1o", "9UBEU28XAwI"], "3540446583": ["7uorzMrIe-Y", "l1bNNo_ewT4", "Z7jnTsFiwlg"], "3540414328": ["RICbig0nj58", "8X7d3R_RKfY", "JPgRw23y308"], "3540495737": ["aCwNzSSJfUg", "ebbWvOV_vOc"], "3540390787": ["r-ukEBgB4Vg", "lZciWzKaxU8", "ZnZMvr90JJM"], "3540504964": ["oVdZ-MEf_qM", "bGFpc_xBZKU", "uSTyacF0-uw"], "3540574597": ["nO5ApvvtRHE", "dBXGajV_dSg"], "76684": [], "84878": ["9bqU8RBlIzc", "Zbyg2NJoLI8", "fGzNW0TmNDk"], "129423": ["8SknIOwL740", "uZBvOmGlbyg", "fwrYRN6jSw0"], "3540440464": ["RMjmod5QLEk", "pXk38C49FFs", "wz2Wr0zLbLc"], "3540514193": ["CUcV_xK1KqU", "LHGdrrYom6A", "TR2yUloHx9s"], "85906": ["TdVUthf7enE", "ZM9ldFz8cPc", "oSY46JvjEmM"], "3540439952": ["FPzf0heTQCA", "T01dXgZDpWM", "jwigny27YMQ"], "3540269967": ["BujzLcLgQjQ"], "3540376981": ["VmVFQX_aSZ4", "7Z2r3IIqQEk", "5_In2Inl0AI"], "3540474769": [], "3540480919": ["hFf2zlzXMPU", "cxZ5g7AYY60", "I667BtZw4lM"], "3540448152": ["NruGJZATekQ", "wtY3U0279Pk", "jHulEFrK2iw"], "76699": ["YCAPnBT5fjI", "srNJgWPV5I4", "5VUUT9hSLs8"], "3540583840": ["75_T0C7acg4", "szgemNztnL0"], "3540510117": [], "3540340651": ["DXG04iDNn1U", "Tm3rBP6ucas", "3jG2-WHgRLY"], "16813": ["BuEZGHoKDfM", "2lnd1B05X2U", "XGllIecSrB4"], "3540382638": ["i1iQCd1bRnM", "Kbp4xllRwRs", "mDwPoOtpwjU"], "3540469679": ["cte09aZ9ylU", "2hkfORSTc_g", "nHyQOxLaOpc"], "3540511661": ["pK0emzJBujI"], "3540479409": ["tMnzBvJdRsU", "Wpo1UOUR0FA", "WiMsKRwULNw"], "3540317106": ["Fj8ld5fNP1M", "MUMcmQhV_-g", "fyhd2DPImW4"], "3540552115": ["jd2nCXS07Ps", "DtUHzCz7tzs", "waYokeGXHH0"], "3540511663": [], "3540511662": ["5ZA7i-EwoPw"], "3540406701": ["SQ8YyuMgtyM", "W-ocnv9GwUU", "XGDL6SQLIjM"], "3540519351": ["YKpwH_MBV_w", "waYokeGXHH0", "QnOxNtLWY2o"], "3540322233": ["kdri_VWIBTI", "lR-tWj8D4II", "g0VJoJiEINk"], "3540498365": [], "3540512708": ["34XdMAbLONU", "oZCXTPMrzbo", "C5LN-SViA2g"], "3540258249": ["G2JOePy15ic", "2h-nBsEMk_w", "cte09aZ9ylU"], "3540303310": ["zlO4d_zYImU", "WYubYpo37hY", "5RcDCkk6J4g"], "3540461007": ["waYokeGXHH0", "NF7PfVBEb2o", "xSv134rcZvc"], "3540464081": ["aPXMcJi61pk", "0YMUcUKjEiI", "oLROJvsuJGk"], "6101": ["UbyCJ0BLhz0", "5VUUT9hSLs8", "zGHSHUj3IsU"], "6102": ["_HXTHVDIO4M", "fkKIyISODvY", "D0Id86M4ARw"], "6104": ["e8lyuxGkgfc", "6LKCW8WcpXE", "mSw4OkM6Md8"], "6105": ["z4tfpzx2nKs", "e8lyuxGkgfc", "mSw4OkM6Md8"], "120284": ["UNk92NkoEuI", "2h-nBsEMk_w", "UpK29ZF6zys"], "3540494812": ["K4PYxGipHWI"], "23521": ["pR0WpydsKWo", "eO0WVkG18GA", "l8PP_gBmIdQ"], "78819": ["d9yJqSRJ7XY", "-SmuziSqxJU", "DH2sPHTilt0"], "23526": ["P3Iju9K-yAU", "ZqBTs-1g98k", "ZrmJirxsgSI"], "3540562408": ["IdsJUKrx01w", "aDPpHb_Qf1s", "f4mEwniTdVA"], "87530": ["yU7UgLnxddI", "RDEjjF5XzBg"], "3540416492": ["3qv7gN-Fepo", "rIerjMrfisA", "BCoL8fe1m2U"], "3540390892": ["-SmuziSqxJU", "DtUHzCz7tzs", "keOUtyZupFs"], "3540507631": ["t8UEMv-Q2EM", "CHzu_mfcx90", "I7EC8tVIT_8"], "115698": ["UpK29ZF6zys", "VSH-7PkwrLA", "jONJJuTA8gc"], "3540563957": ["4u6h7_pFTwQ", "9j-bvmWsxSs", "3JN55ySZsLg"], "3540503031": ["oSTboA1LUvw", "D93u_sEQt68", "FiqTwII3Ogg"], "3540547068": ["CWkwvdL2Dgg", "bDdVzM0rFhI", "fLy9WdcLsB4"], "3540479485": ["ZGoi7at9ROA", "ZbFu8jdlcfA"]};
+var VIDEOS = {"7680": ["_6q1PXE4XXc", "zLMp9xlCwLs", "x1sSw4DXQH0"], "35841": ["uQiZbx-an_Q", "9cOLURNGDic", "oM0EAantKrA"], "3540317699": ["kKrs3aI7zaI", "wB_QpTFi2nU", "mHno0GlSk6E"], "3540384774": ["E0gabNSnUSM", "Wof1dSX-G2o", "SZtvV6E3M2E"], "3540350470": ["UoCzS-Nd1MI"], "3540394507": ["oAemHtMHYU0", "lK97RVJhofM", "4nptTEBsGOI"], "3540425739": ["RF8U6gwdXFw", "mCgAxHdeufg", "02n-_hKS17A"], "3540561937": ["NRQxXLoS-u8", "JPl-vNIv0DU"], "3540513301": ["UMS6gPXp5TI", "xBC3-laZhhw", "2gUiIp2S504"], "3540412438": ["BH8OLSTJCts", "J2H7aCIJ-b8", "A5OzS_fb4vE"], "3540379671": ["jd2nCXS07Ps", "vHZDTGiWOoE", "Pycmd_zWOpI"], "35349": ["LExft-hRZUE", "20tqsxBfLfY", "Gw7EosmskZc"], "3540568089": ["_O5l7-PiO8o", "jUgAlsr0hPo"], "6169": ["fTUeeyrb4_Q", "5q8QXeHwnho", "yAyFyEFoZvs"], "3540557849": ["cxZ5g7AYY60", "FRAyFjgJBP4"], "3540496412": ["6abthKrI_z4", "fh-W3ZbQ_Qo", "xVS3wEniefQ"], "3540268061": ["r9hf1OJFHYQ", "GmvTjjBSZWU", "4HK0qPZn4ao"], "3540512801": ["sv6GTnhyjZw", "JvGExmIMKZ0", "aCwNzSSJfUg"], "3540456482": ["tMnzBvJdRsU", "SfYyFdojgwc", "0tZyxljeA7M"], "3540485667": ["oLXP_rCYylk", "hQ_ICregRSk", "_B1tjeMVf8E"], "3540443171": ["JUQCx6vs97k", "R3gM4GrQM34", "YjyjDH1RLD8"], "3540344872": [], "3540400168": ["H6K8-8z6AnI", "N4NMC-KIa44", "9kg11RBjMVA"], "3540439595": ["uQiZbx-an_Q", "kw52VbhqHdQ", "exTr2GdTfWk"], "3540411950": ["jSBhQDcY5WE", "-k9__zDTWlo", "cZoS2-SwluU"], "3540523567": ["7wevJuChJMw"], "3540397615": ["JU0DUk1bhCk", "yWkKbntBcpc", "83uTnkoFlsc"], "22065": ["1JNL85tjVdY", "QZCfai_tIE4", "9kg11RBjMVA"], "3540346938": ["dENCjBq-qAA", "8_lsa3swdyE"], "3540478529": ["1D4wXxFyE-8", "TnLGasCNORg", "CeR8FqUdVq4"], "3540347460": ["83jdLpItgb8", "wFi_3o6bjpo", "Ik9ZXJH6xIc"], "3540350534": ["OlhumtJGXLw", "0fMmcWDjZDA", "pWZLfOzhEQg"], "3540440134": ["b482UvRG8xo", "NlZLstlKQvA", "fQuj8swjxps"], "3540262987": ["lPJMwaflzYI", "1YDXWJpOLU8", "AIgFgUKCcUM"], "3540569676": ["o8dVVq9kboQ", "WYubYpo37hY", "5RcDCkk6J4g"], "3540330578": ["G2JOePy15ic", "YUuT0o8ukWg", "3QnBFiDb6gk"], "3540479068": ["nc4lUGIAXL0", "i72iBfzwVhY", "nUdvJB1aQ2s"], "12384": ["8TFD6AMacg0", "ZOG3jfJ9OVg", "Wii6mmKBZro"], "3540452963": ["yDWZ36MHXls", "_CY8RQZHKYo", "wQjMdqU2MS8"], "3540384361": ["OMkGE5OSTsg", "noL6wWhkHJA", "9gyQ5mhcgPs"], "3540530801": ["p5_a61OPVCo", "YmpkcviwDFE", "ecU9miIWAFw"], "3540387442": ["BL4HLt3uhW0", "rYzzbt_c-Yc", "nUsq65OK4-I"], "3540523126": ["SwzroYHwtvQ", "LOjhrIpuC_k", "zb8pXGZkTDY"], "3540557434": ["OeXByR9jSCU"], "3540557435": [], "3540351612": ["qDwLSdaONKk", "1I1Wc3wxHgA", "TATVVn5epnk"], "3540449407": ["is5mWsh99tE", "opwYkJCDzvo", "din0NI6kkP8"], "3540531839": [], "3540484228": ["Qm7I84nizBI", "dRQwai-rPPI", "IakDItZ7f7Q"], "3540450438": ["TLWObpevLEM", "4ag2_0f80lw", "7nSnovSdRqQ"], "3540397704": ["OMtvDDnbVv0", "J_1DN5u8oPY", "R3gM4GrQM34"], "3540466827": ["opwYkJCDzvo", "C3VvYJn9aHA", "m0ccN3yLb-w"], "3213": ["A6j7mUxGz20", "F6HKNkRUg_g", "qlDOokjBApo"], "3540564111": ["ODyXTZnI9LQ", "6qfORupzU5s", "VaSAoLe-Fh4"], "3540383888": ["PnZKmEGvYWo", "Zivq9nn_JFg", "YGqjdozcDXc"], "3540385937": ["GPNOoF3Bk7w", "76uqtti6BJQ", "O6IxXDRREMQ"], "3540331153": [], "3540333204": ["QxjOauMTlvY", "qqr4qXuY6EI", "V2aPx4KPkkY"], "3540443284": ["txwchf2nnv8", "_GtuLPljT8Y", "K0KTS2ArbPY"], "3540511894": ["SNJsoqAipSE", "0y5KxYqqpyE", "ipEQLW-wT6g"], "3540499604": ["Xpd2IJhC8vs", "FIYAGsK-tUA", "psdA20Adgic"], "3540378264": ["lOfI6mHxG4s", "Zbyg2NJoLI8", "jEr3jpt2uXc"], "12442": ["G2JOePy15ic", "Ls8cMOYfwfU", "hjNJLMCDKOY"], "38554": ["izLsWcaesmo", "m5kZtODDb_4", "TMh7s46u35E"], "3540429466": ["mNwqQRcd67k", "a-s2Vh7IHcY", "F9_vq9cWKK8"], "4765": ["igBrtRCPlZU", "pL5osbX8hJ0", "YEFfkonKnx8"], "3540494494": [], "6303": ["O89O26OiQZw", "FXn_kKYfQrE", "N9wBzXtiWno"], "3540477090": ["r93pkX7qz8I", "rC-4FxFIOtA", "tHvJryDg-mg"], "3540449955": ["s08lW4CPI0k", "sCgby6iftHg", "0gYihsMUa3A"], "91301": ["-k9__zDTWlo", "jSBhQDcY5WE", "cZoS2-SwluU"], "115366": ["G3ghoCreLD8", "llsfVR_vI5Q", "NQGEYJWFRB4"], "42151": [], "17578": ["-SmuziSqxJU", "Z7jnTsFiwlg", "UXq4HLDlros"], "19114": ["AUyf1XjSgUo", "DJuww_YtAzM", "heWEE3if_PQ"], "3540374700": ["NF7PfVBEb2o", "tzqeGpuLeoI", "Xpd2IJhC8vs"], "25773": ["y9HiHQyJ2u4", "iuP56ALmKZw", "dAT7YcsJ5H4"], "3540314287": ["Ymlm2iEy5_Q", "c4RSshJdNEw", "ntzpXrr27Ww"], "3540436656": ["-R1gyTPHTS0", "Clnl9u6cVQo", "HYc2Ajos-ds"], "3540407990": ["ea7bM7PXr4U", "ps5OXDbJn8Y", "Bqki34Oqcz4"], "27831": [], "3540459705": ["y5lkWEJ1fU8", "qZk6lUp6Jc8", "d9QMQr_Hh8Y"], "3540417730": ["phIMDCjenso", "12D4ODX2_fI", "-WipQ0p9DOA"], "3540392140": ["op_1nA7VDKc", "cs5W4duo-1o", "RxWW5VqnFrw"], "3540332242": ["FXn_kKYfQrE", "187jTd8fO88", "Zbyg2NJoLI8"], "15058": ["4vcycq0i_A4", "OP1Q9QGkPlo", "3glMy7Q0m7g"], "39124": ["qZk6lUp6Jc8"], "3540561622": ["QioE4oJHusk", "xsgz69IIWgA", "CzK2PUx4f_M"], "3540495574": ["F-xwcfRGk98", "47iTmntHhG8", "jbez7wPYIY0"], "3540551386": [], "7387": ["F27cAjmbD0Y", "BhxH3gFAFUI", "9QDbqVnEjrU"], "3540561116": ["O05QPPY8BaI", "3JWMeBmeHLQ", "ClV2n2ltEhc"], "21728": ["fdVVrU07G2k", "el5K1WYmbKw", "RI_zGa32vHE"], "5857": ["-ii3OARTOO8", "5Vn53EFI9gs", "btL_jzEnZNw"], "3540587745": [], "3540592867": ["gf5XvzfO2t4", "t7qHOqYGkGk", "xr-RUbGfaF8"], "3540488420": ["_fAg7Qk79wA", "-qJwU8H8UqQ", "sUtxSn3teYI"], "3540295908": ["9o-mGY8_rLI", "VSKIKIqmojo", "FqT1SyF6ScU"], "3540445417": ["EEMxs8RWbDk", "kYuw5Lr2sdk", "weTAEtcsK3M"], "3540483818": ["is5mWsh99tE", "Wpo1UOUR0FA", "DxTJcdrPhUU"], "77548": ["Ymlm2iEy5_Q", "Zjzzqm5PbVY", "yiIQdE9X3_0"], "3540461808": ["qNnkVZEjam8", "eW2DWDVja7Y", "cJF6-NCAGDI"], "3540465394": ["eW2DWDVja7Y", "uSTyacF0-uw", "QV0VQuZKics"], "3540381426": ["sxGbSaT9y2s", "fhtbGKI_3U4", "1I1Wc3wxHgA"], "3540407028": ["rbgbeWL9J2Q", "oTmhgnRcB4Y", "TEOoJjGbYB0"], "3540340980": ["OAr1PtcCvm8", "00v7w5NgIFI", "adluoGgRYUo"], "3540318962": ["yAyFyEFoZvs", "Gve33ctPskA", "02sroZqq12I"], "3540468986": ["3QnBFiDb6gk", "3SGE6eTVNT8", "WKOFTGnMRbA"], "3540520700": ["SwzroYHwtvQ", "uiBgIdeJPME", "28rdXxkUfhQ"], "3540542205": ["-3JLefRMBWw", "0jIa_-LOdX8"], "3540585727": ["1YDXWJpOLU8"], "3540454656": ["wV6DcOGWg1g", "zQYg5OIOUTQ", "Rt_MzU7LGqE"], "3540411658": ["83uTnkoFlsc", "Ihd2-0eoB5U", "-SmuziSqxJU"], "3540363021": ["xnRZ_J0zFTk", "REFQeIiAXXo", "L3EDmKAPe8s"], "3540379405": ["kpLdk_nJ9DA", "_CYm7u4sPLQ", "Ww66tfqZdfY"], "3540409613": ["bKCwfZE1Vxw", "YWEk6-iA8FA", "U_SLL3-NEMM"], "3540535569": ["G6hCjGHwPl0", "-m2KfynHrTg", "BFS2f2oTUtw"], "3540423442": ["hdIFg-aGHPI", "fGzNW0TmNDk", "9zAqU87BaFc"], "3540271379": ["Y0Mpqf9uOCs", "tGzr1mjH1D0", "1hrUGcPgvWc"], "3540495635": ["NJSJZCBCa8E"], "3540498200": [], "3540406041": ["kSd69FSZyz4", "n6cNvhHXHsE", "yfsHaEMpX48"], "3540580121": ["Af2FcGa_CoM"], "3540572957": [], "3540584734": ["O4HsM6A1aF0"], "3540444959": ["03JYY5MlRqE", "X7KqqGRe8-I", "2hkfORSTc_g"], "3540461344": ["ik8e17DavyQ", "PFfacxDOSc4", "3KnK8LiIPvY"], "3540448547": ["TQCE5CHtVUg", "6CTFguZvv-M", "qnzlqF5GVRQ"], "3540505895": [], "3540506929": ["Jy19qHQgttA", "5ZA7i-EwoPw"], "3540481842": ["S-LtSEmTBkU", "lK97RVJhofM", "_os-UH2xw2A"], "97083": ["JlJpjrAuFsU", "-SmuziSqxJU", "z4tfpzx2nKs"], "3540319549": ["xPYCYFwqBbQ", "2lnd1B05X2U", "jONJJuTA8gc"], "3540475710": ["8zQtuUamLZk", "1KjnCmS5QBY", "TR2yUloHx9s"], "102211": ["3VnYaRCaI-A", "o7VRggxtBXk", "kpLdk_nJ9DA"], "3540261194": ["kZb1vt4AsDU", "6lkkcbJDT80", "8E9IBOjkL5I"], "27979": ["ih6QuULLsKs", "sY16zMMs0h0", "Vlt7e2QJo_g"], "3540386636": ["vAlvsARKDiQ", "KA8pSyULtG0", "LdYFf0648GQ"], "3540405067": ["_GtuLPljT8Y", "H07raLVfkIE", "RASvuza3VXw"], "3540511570": [], "3540377944": ["l9UKNe7crp0", "M7m8ewbGvGA", "X0gFUiXhMb0"], "3540421977": ["bDxcREb_Ba0", "4kkamku-lkY", "-G6nJbMuCVI"], "3540535133": ["WY2XKc5R3LM", "QH4jrLL-sS4", "K41ChMeJfHE"], "3540575585": ["wTfzWbRtA3Y", "rP320kRpbf0", "FV-PGuvHt4U"], "94052": ["b382_mOoMmc", "vFrMGj51_tY", "4_KUEA4XZrc"], "16229": ["WThwQ294VmA", "1QCNoZgh-Bg", "sf7h5QN-hC8"], "3540290406": ["VHziYb55JMM", "k83k8PhPMD0", "vcZyUDJyJlI"], "3540343656": ["259KDN2vQdE", "1erv46zwnHs", "B8-f9PqnnQE"], "3540365167": ["BAj8Nus0R9Q", "9kqs3Yi1N1o", "9UBEU28XAwI"], "3540446583": ["7uorzMrIe-Y", "l1bNNo_ewT4", "Z7jnTsFiwlg"], "3540414328": ["RICbig0nj58", "8X7d3R_RKfY", "JPgRw23y308"], "3540495737": ["aCwNzSSJfUg", "ebbWvOV_vOc"], "3540390787": ["r-ukEBgB4Vg", "lZciWzKaxU8", "ZnZMvr90JJM"], "3540504964": ["oVdZ-MEf_qM", "bGFpc_xBZKU", "uSTyacF0-uw"], "3540574597": ["nO5ApvvtRHE", "dBXGajV_dSg"], "76684": [], "84878": ["9bqU8RBlIzc", "Zbyg2NJoLI8", "fGzNW0TmNDk"], "129423": ["8SknIOwL740", "uZBvOmGlbyg", "fwrYRN6jSw0"], "3540440464": ["RMjmod5QLEk", "pXk38C49FFs", "wz2Wr0zLbLc"], "3540514193": ["CUcV_xK1KqU", "LHGdrrYom6A", "TR2yUloHx9s"], "85906": ["TdVUthf7enE", "ZM9ldFz8cPc", "oSY46JvjEmM"], "3540439952": ["FPzf0heTQCA", "T01dXgZDpWM", "jwigny27YMQ"], "3540269967": ["BujzLcLgQjQ"], "3540376981": ["VmVFQX_aSZ4", "7Z2r3IIqQEk", "5_In2Inl0AI"], "3540474769": [], "3540480919": ["hFf2zlzXMPU", "cxZ5g7AYY60", "I667BtZw4lM"], "3540448152": ["NruGJZATekQ", "wtY3U0279Pk", "jHulEFrK2iw"], "76699": ["YCAPnBT5fjI", "srNJgWPV5I4", "5VUUT9hSLs8"], "3540583840": ["75_T0C7acg4", "szgemNztnL0"], "3540510117": [], "3540340651": ["DXG04iDNn1U", "Tm3rBP6ucas", "3jG2-WHgRLY"], "16813": ["BuEZGHoKDfM", "2lnd1B05X2U", "XGllIecSrB4"], "3540382638": ["i1iQCd1bRnM", "Kbp4xllRwRs", "mDwPoOtpwjU"], "3540469679": ["cte09aZ9ylU", "2hkfORSTc_g", "nHyQOxLaOpc"], "3540511661": ["pK0emzJBujI"], "3540479409": ["tMnzBvJdRsU", "Wpo1UOUR0FA", "WiMsKRwULNw"], "3540317106": ["Fj8ld5fNP1M", "MUMcmQhV_-g", "fyhd2DPImW4"], "3540552115": ["jd2nCXS07Ps", "DtUHzCz7tzs", "waYokeGXHH0"], "3540511663": [], "3540511662": ["5ZA7i-EwoPw"], "3540406701": ["SQ8YyuMgtyM", "W-ocnv9GwUU", "XGDL6SQLIjM"], "3540519351": ["YKpwH_MBV_w", "waYokeGXHH0", "QnOxNtLWY2o"], "3540322233": ["kdri_VWIBTI", "lR-tWj8D4II", "g0VJoJiEINk"], "3540498365": [], "3540512708": ["34XdMAbLONU", "oZCXTPMrzbo", "C5LN-SViA2g"], "3540258249": ["G2JOePy15ic", "2h-nBsEMk_w", "cte09aZ9ylU"], "3540303310": ["zlO4d_zYImU", "WYubYpo37hY", "5RcDCkk6J4g"], "3540461007": ["waYokeGXHH0", "NF7PfVBEb2o", "xSv134rcZvc"], "3540464081": ["aPXMcJi61pk", "0YMUcUKjEiI", "oLROJvsuJGk"], "6101": ["UbyCJ0BLhz0", "5VUUT9hSLs8", "zGHSHUj3IsU"], "6102": ["_HXTHVDIO4M", "fkKIyISODvY", "D0Id86M4ARw"], "6104": ["e8lyuxGkgfc", "6LKCW8WcpXE", "mSw4OkM6Md8"], "6105": ["z4tfpzx2nKs", "e8lyuxGkgfc", "mSw4OkM6Md8"], "120284": ["UNk92NkoEuI", "2h-nBsEMk_w", "UpK29ZF6zys"], "3540494812": ["K4PYxGipHWI"], "23521": ["pR0WpydsKWo", "eO0WVkG18GA", "l8PP_gBmIdQ"], "78819": ["d9yJqSRJ7XY", "-SmuziSqxJU", "DH2sPHTilt0"], "23526": ["P3Iju9K-yAU", "ZqBTs-1g98k", "ZrmJirxsgSI"], "3540562408": ["IdsJUKrx01w", "aDPpHb_Qf1s", "f4mEwniTdVA"], "87530": ["yU7UgLnxddI", "RDEjjF5XzBg"], "3540416492": ["3qv7gN-Fepo", "rIerjMrfisA", "BCoL8fe1m2U"], "3540390892": ["-SmuziSqxJU", "DtUHzCz7tzs", "keOUtyZupFs"], "3540507631": ["t8UEMv-Q2EM", "CHzu_mfcx90", "I7EC8tVIT_8"], "115698": ["UpK29ZF6zys", "VSH-7PkwrLA", "jONJJuTA8gc"], "3540563957": ["4u6h7_pFTwQ", "9j-bvmWsxSs", "3JN55ySZsLg"], "3540503031": ["oSTboA1LUvw", "D93u_sEQt68", "FiqTwII3Ogg"], "3540547068": ["CWkwvdL2Dgg", "bDdVzM0rFhI", "fLy9WdcLsB4"], "3540479485": ["ZGoi7at9ROA", "ZbFu8jdlcfA"]};
 
+// --- Détection automatique de la langue (Français si navigateur fr, sinon English) ---
+var navLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+var lang = navLang.indexOf("fr") === 0 ? "fr" : "en";
+
+var I18N = {
+  fr: {
+    choisirGroupe: "Choisir un groupe...",
+    masquerPanneau: "Masquer le panneau",
+    afficherPanneau: "Afficher le panneau",
+    masquerReglages: "Masquer les réglages",
+    afficherReglages: "Afficher les réglages",
+    ecouter: "▶ Écouter",
+    ecouterTitre: "Écouter : ",
+    autreVideo: "Autre vidéo aléatoire",
+    fermerLecteur: "Fermer le lecteur",
+    musiciensLien: "Musiciens de ce lien :",
+    musicienSing: "Musicien :",
+    musiciensPlur: "Musiciens :",
+    aucunCommun: "Aucun musicien en commun avec un autre groupe.",
+    groupesLies: "Groupes liés (musiciens en commun) :",
+    musiciensPlusieurs: "Musiciens présents dans plusieurs groupes :",
+    groupeSing: "groupe",
+    groupePlur: "groupes",
+    zoomAuto: "Zoom auto",
+    nomsGroupes: "Noms des groupes",
+    bulles: "Bulles (%)",
+    texteGroupes: "Texte groupes (%)",
+    texteMusiciens: "Texte musiciens (%)",
+    seuilNoms: "Seuil noms (px)",
+    nomsMusiciens: "Noms des musiciens"
+  },
+  en: {
+    choisirGroupe: "Select a band...",
+    masquerPanneau: "Hide panel",
+    afficherPanneau: "Show panel",
+    masquerReglages: "Hide settings",
+    afficherReglages: "Show settings",
+    ecouter: "▶ Listen",
+    ecouterTitre: "Listen: ",
+    autreVideo: "Another random video",
+    fermerLecteur: "Close player",
+    musiciensLien: "Musicians on this link:",
+    musicienSing: "Musician:",
+    musiciensPlur: "Musicians:",
+    aucunCommun: "No shared musicians with another band.",
+    groupesLies: "Related bands (shared musicians):",
+    musiciensPlusieurs: "Musicians in multiple bands:",
+    groupeSing: "band",
+    groupePlur: "bands",
+    zoomAuto: "Auto zoom",
+    nomsGroupes: "Band names",
+    bulles: "Bubbles (%)",
+    texteGroupes: "Band text (%)",
+    texteMusiciens: "Musician text (%)",
+    seuilNoms: "Name threshold (px)",
+    nomsMusiciens: "Musician names"
+  }
+};
+
+function t(cle) { return I18N[lang][cle]; }
+function plGroupe(n) { return n + " " + (n > 1 ? t("groupePlur") : t("groupeSing")); }
 
 // État courant de la page
-var etat = {survolNoeud: null, survolLien: null, noeudClic: null, musicien: null};
+var etat = {
+  survolNoeud: null,
+  survolLien: null,
+  noeudClic: null,
+  lienClicIds: null,
+  musicien: null,
+  ytNoeud: null
+};
 
-function pl(n, mot) { return n + " " + mot + (n > 1 ? "s" : ""); }
+// Réglages manuels (panneau du bas)
+var cfg = {
+  autoZoom: false,
+  afficherNomsGroupes: true,
+  multBulle: 1.0,
+  multTexteGroupes: 1.0,
+  multTexteMusiciens: 1.0,
+  seuilTexte: SEUIL,
+  afficherNomsMusiciens: false
+};
 
 // Texte en gras (le caractère < ou & est protégé)
-function gras(t) {
-  if (!GRAS || !t || t === " ") return t || "";
-  return "<b>" + String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</b>";
+function gras(txt) {
+  if (!GRAS || !txt || txt === " ") return txt || "";
+  return "<b>" + String(txt).replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</b>";
 }
 
 // Couleurs de Gephi, contour blanc au survol / à la sélection
@@ -378,111 +455,171 @@ nodes.update(Object.keys(COULEURS).map(function (id) {
 }));
 
 // Bulles : taille, étiquette centrée sur la bulle, estompage
+var cacheNoeuds = {};
+var cacheLiens = {};
 
 function majNoeuds() {
   var s = network.getScale();
-  var f = Math.pow(Z0 / s, 1 - ALPHA);
-  var focus = null, forces = new Set();
-  var couleurActive = TEXTE_DEFAUT;
+  var f = cfg.autoZoom ? Math.pow(Z0 / s, 1 - ALPHA) : 1;
 
-  // 1. Détermine le groupe d'éléments actifs (survol prioritaire sur le clic)
-  if (etat.survolNoeud !== null) {
-    focus = new Set(network.getConnectedNodes(etat.survolNoeud));
-    focus.add(etat.survolNoeud);
-    couleurActive = TEXTE_SURVOL;
-  } else if (etat.survolLien !== null) {
-    focus = new Set(network.getConnectedNodes(etat.survolLien));
-    couleurActive = TEXTE_SURVOL;
-  } else if (etat.musicien !== null) {
-    focus = new Set(ARTISTES[etat.musicien].noeuds);
-    couleurActive = TEXTE_CLIC;
+  // 1. Groupe sélectionné au clic (prioritaire, reste en rouge)
+  var focusClic = null;
+  if (etat.musicien !== null) {
+    focusClic = new Set(ARTISTES[etat.musicien].noeuds);
   } else if (etat.noeudClic !== null) {
-    focus = new Set(network.getConnectedNodes(etat.noeudClic));
-    focus.add(etat.noeudClic);
-    couleurActive = TEXTE_CLIC;
+    focusClic = new Set(network.getConnectedNodes(etat.noeudClic));
+    focusClic.add(etat.noeudClic);
   }
 
-  if (focus) focus.forEach(function (id) { forces.add(id); });
-  if (etat.noeudClic !== null) forces.add(etat.noeudClic);
+  // 2. Groupe survolé à la souris (en jaune)
+  var focusSurvol = null;
+  if (etat.survolNoeud !== null) {
+    focusSurvol = new Set(network.getConnectedNodes(etat.survolNoeud));
+    focusSurvol.add(etat.survolNoeud);
+  } else if (etat.survolLien !== null) {
+    focusSurvol = new Set(network.getConnectedNodes(etat.survolLien));
+  }
 
-  nodes.update(Object.keys(BASE).map(function (id) {
+  var aUnFocus = focusClic !== null || focusSurvol !== null;
+  var modifs = [];
+
+  Object.keys(BASE).forEach(function (id) {
     var b = BASE[id];
-    var rayon = b[0] * f;
-    var police = b[1] * f;
-    var force = forces.has(id);
-    var visible = force || police * s >= SEUIL;
-    if (force) police = Math.max(police, (SEUIL * 1.4) / s);
+    var rayon = b[0] * f * cfg.multBulle;
+    var police = b[1] * f * cfg.multTexteGroupes;
 
-    var estDansFocus = focus !== null && focus.has(id);
-    var c = estDansFocus ? couleurActive : (focus === null ? TEXTE_DEFAUT : "rgba(255,255,255,0.15)");
+    var dansClic = focusClic !== null && focusClic.has(id);
+    var dansSurvol = focusSurvol !== null && focusSurvol.has(id);
+    var force = dansClic || dansSurvol;
+
+    // La case « Noms des groupes » commande tous les noms (y compris survol et sélection).
+    // Si une sélection au clic est active, on masque les noms hors sélection.
+    var visible = false;
+    if (cfg.afficherNomsGroupes) {
+      if (focusClic !== null) {
+        visible = force;
+      } else {
+        visible = dansSurvol || police * s >= cfg.seuilTexte;
+      }
+    }
+
+    if (force) police = Math.max(police, (cfg.seuilTexte * 1.4) / s);
+
+    // Le rouge (clic) reste prioritaire sur le jaune (survol)
+    var c = TEXTE_DEFAUT;
+    if (dansClic) c = TEXTE_CLIC;
+    else if (dansSurvol) c = TEXTE_SURVOL;
+    else if (aUnFocus) c = "rgba(255,255,255,0.15)";
+
+    var opacite = (!aUnFocus || force) ? 1 : 0.1;
+    var texte = visible ? gras(LABELS[id]) : "";
     var contour = police * (CONTOUR / 16);
     var decalageY = -(rayon + 3 + police * 0.58);
 
-    return {
-      id: id, size: rayon, opacity: (focus === null || estDansFocus) ? 1 : 0.1,
-      label: visible ? gras(LABELS[id]) : "",
+    // Signature de l'état visuel pour éviter les mises à jour inutiles
+    var sig = rayon.toFixed(2) + "|" + police.toFixed(2) + "|" + opacite + "|" + c + "|" + texte;
+    if (cacheNoeuds[id] === sig) return;
+    cacheNoeuds[id] = sig;
+
+    modifs.push({
+      id: id,
+      size: rayon,
+      opacity: opacite,
+      label: texte,
       font: {
-        size: police, color: c, vadjust: decalageY,
+        size: police,
+        color: c,
+        vadjust: decalageY,
         strokeWidth: contour,
         bold: {size: police, color: c, strokeWidth: contour}
       }
-    };
-  }));
+    });
+  });
+
+  if (modifs.length) nodes.update(modifs);
 }
 
 function majLiens() {
-  var actifs = null, etiquettes = {};
-  var couleurTexteLien = TEXTE_DEFAUT;
-  var fondu = etat.musicien !== null || etat.survolNoeud !== null || etat.noeudClic !== null;
+  var s = network.getScale();
+  var f = cfg.autoZoom ? Math.pow(Z0 / s, 1 - ALPHA) : 1;
+  var tailleLien = TLIENS * f * cfg.multTexteMusiciens;
+  var contourLien = tailleLien * (CONTOUR / 16);
 
-  if (etat.survolLien !== null) {
-    actifs = new Set([etat.survolLien]);
-    etiquettes[etat.survolLien] = NOMS[etat.survolLien];
-    couleurTexteLien = TEXTE_SURVOL;
-  } else if (etat.survolNoeud !== null) {
-    var sel = network.getConnectedEdges(etat.survolNoeud);
-    actifs = new Set(sel);
-    sel.forEach(function (id) { etiquettes[id] = NOMS[id]; });
-    couleurTexteLien = TEXTE_SURVOL;
-  } else if (etat.musicien !== null) {
-    actifs = new Set();
+  // 1. Liens actifs par clic (restent en rouge)
+  var clicSet = new Set();
+  var labelsClic = {};
+  if (etat.musicien !== null) {
     var nomM = ARTISTES[etat.musicien].nom;
     edges.getIds().forEach(function (id) {
       if ((LIENS_ART[id] || []).indexOf(etat.musicien) >= 0) {
-        actifs.add(id);
-        etiquettes[id] = nomM;
+        clicSet.add(id);
+        labelsClic[id] = nomM;
       }
     });
-    couleurTexteLien = TEXTE_CLIC;
   } else if (etat.noeudClic !== null) {
-    var selClic = network.getConnectedEdges(etat.noeudClic);
-    actifs = new Set(selClic);
-    selClic.forEach(function (id) { etiquettes[id] = NOMS[id]; });
-    couleurTexteLien = TEXTE_CLIC;
+    network.getConnectedEdges(etat.noeudClic).forEach(function (id) {
+      clicSet.add(id);
+      labelsClic[id] = NOMS[id];
+    });
   }
 
-  edges.update(edges.getIds().map(function (id) {
-    var on = actifs !== null && actifs.has(id);
-    var estompe = fondu && actifs !== null && !on;
-    return {
+  // 2. Liens actifs par survol (en jaune)
+  var survolSet = new Set();
+  var labelsSurvol = {};
+  if (etat.survolLien !== null) {
+    survolSet.add(etat.survolLien);
+    labelsSurvol[etat.survolLien] = NOMS[etat.survolLien];
+  } else if (etat.survolNoeud !== null) {
+    network.getConnectedEdges(etat.survolNoeud).forEach(function (id) {
+      survolSet.add(id);
+      labelsSurvol[id] = NOMS[id];
+    });
+  }
+
+  var fondu = clicSet.size > 0 || survolSet.size > 0;
+  var modifs = [];
+
+  edges.getIds().forEach(function (id) {
+    var dansClic = clicSet.has(id);
+    var dansSurvol = survolSet.has(id);
+    var on = dansClic || dansSurvol;
+
+    var couleurTexte = dansClic ? TEXTE_CLIC : (dansSurvol ? TEXTE_SURVOL : TEXTE_DEFAUT);
+    var couleurTrait = on ? "#ffffff" : (fondu ? LIEN_ESTOMPE : LIEN);
+    var brut = !cfg.afficherNomsMusiciens ? "" : (dansClic ? labelsClic[id] : (dansSurvol ? labelsSurvol[id] : ""));
+    var texte = brut ? gras(brut) : " ";
+
+    // N'inclut la taille de police dans la signature que si le lien affiche un nom
+    var sigTaille = brut ? tailleLien.toFixed(2) : "0";
+    var sig = couleurTrait + "|" + couleurTexte + "|" + sigTaille + "|" + texte;
+    if (cacheLiens[id] === sig) return;
+    cacheLiens[id] = sig;
+
+    var maj = {
       id: id,
-      label: etiquettes[id] ? gras(etiquettes[id]) : " ",
-      width: 1,
-      font: {
-        color: couleurTexteLien,
-        bold: {color: couleurTexteLien}
-      },
-      color: {
-        color: on ? "#ffffff" : (estompe ? LIEN_ESTOMPE : LIEN),
-        highlight: "#ffffff", hover: "#ffffff"
-      }
+      label: texte,
+      color: {color: couleurTrait, highlight: "#ffffff", hover: "#ffffff"}
     };
-  }));
+
+    if (brut) {
+      maj.font = {
+        size: tailleLien,
+        color: couleurTexte,
+        strokeWidth: contourLien,
+        bold: {size: tailleLien, color: couleurTexte, strokeWidth: contourLien}
+      };
+    }
+
+    modifs.push(maj);
+  });
+
+  if (modifs.length) edges.update(modifs);
 }
 
-function rafraichir() { majNoeuds(); majLiens(); }
-
-// --- Boîte d'information ---
+function rafraichir() {
+  majNoeuds();
+  majLiens();
+}
 
 // --- Lecteur YouTube en haut à droite ---
 var panneauYT = document.createElement("div");
@@ -502,16 +639,15 @@ actionsYT.style.cssText = "display:flex;gap:6px;flex-shrink:0;";
 
 var btnAleaYT = document.createElement("button");
 btnAleaYT.textContent = "↻";
-btnAleaYT.title = "Autre vidéo aléatoire";
 btnAleaYT.style.cssText = "background:#222;border:1px solid #555;border-radius:4px;color:#fff;cursor:pointer;padding:1px 6px;";
 
 var btnFermerYT = document.createElement("button");
 btnFermerYT.textContent = "✕";
-btnFermerYT.title = "Fermer le lecteur";
 btnFermerYT.style.cssText = "background:none;border:none;color:#aaa;cursor:pointer;font-size:14px;";
 btnFermerYT.onclick = function () {
   panneauYT.style.display = "none";
   iframeYT.src = "";
+  etat.ytNoeud = null;
 };
 
 actionsYT.appendChild(btnAleaYT);
@@ -532,10 +668,12 @@ function chargerVideoGroupe(nid) {
   if (!liste.length) {
     panneauYT.style.display = "none";
     iframeYT.src = "";
+    etat.ytNoeud = null;
     return;
   }
+  etat.ytNoeud = nid;
   var vid = liste[Math.floor(Math.random() * liste.length)];
-  titreYT.textContent = "Écouter : " + LABELS[nid];
+  titreYT.textContent = t("ecouterTitre") + LABELS[nid];
   iframeYT.src = ["https://youtube.com", "embed", vid].join("/") + "?rel=0";
   btnAleaYT.style.display = liste.length > 1 ? "inline-block" : "none";
   btnAleaYT.onclick = function () { chargerVideoGroupe(nid); };
@@ -559,7 +697,6 @@ conteneurGauche.appendChild(contenuGauche);
 var panneauOuvert = true;
 var btnPlier = document.createElement("button");
 btnPlier.textContent = "‹";
-btnPlier.title = "Masquer le panneau";
 btnPlier.style.cssText = "width:34px;height:36px;flex-shrink:0;cursor:pointer;" +
   "background:rgba(20,20,20,0.9);color:#ffffff;border:1px solid #555;" +
   "border-radius:6px;font:bold 20px/1 sans-serif;display:flex;" +
@@ -573,16 +710,35 @@ function basculerPanneau(forcerOuvert) {
     contenuGauche.style.opacity = "1";
     contenuGauche.style.pointerEvents = "auto";
     btnPlier.textContent = "‹";
-    btnPlier.title = "Masquer le panneau";
+    btnPlier.title = t("masquerPanneau");
   } else {
     contenuGauche.style.width = "0px";
     contenuGauche.style.opacity = "0";
     contenuGauche.style.pointerEvents = "none";
     btnPlier.textContent = "›";
-    btnPlier.title = "Afficher le panneau";
+    btnPlier.title = t("afficherPanneau");
   }
 }
 btnPlier.onclick = function () { basculerPanneau(); };
+
+// --- Sélecteur de langue Français | English (tout en haut du volet de gauche) ---
+var barreLangue = document.createElement("div");
+barreLangue.style.cssText = "display:flex;align-items:center;justify-content:center;gap:8px;" +
+  "background:rgba(20,20,20,0.92);color:#888;border:1px solid #444;" +
+  "border-radius:6px;padding:6px 10px;font:13px sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.6);";
+
+var btnFr = document.createElement("button");
+btnFr.textContent = "Français";
+btnFr.style.cssText = "background:none;border:none;padding:0;cursor:pointer;font:13px sans-serif;";
+
+var btnEn = document.createElement("button");
+btnEn.textContent = "English";
+btnEn.style.cssText = "background:none;border:none;padding:0;cursor:pointer;font:13px sans-serif;";
+
+barreLangue.appendChild(btnFr);
+barreLangue.appendChild(document.createTextNode("|"));
+barreLangue.appendChild(btnEn);
+contenuGauche.appendChild(barreLangue);
 
 // --- Menu de sélection des groupes ---
 var panneauSelect = document.createElement("div");
@@ -595,7 +751,6 @@ selectGroupe.style.cssText = "width:100%;padding:5px 6px;font:14px sans-serif;co
 
 var optDefaut = document.createElement("option");
 optDefaut.value = "";
-optDefaut.textContent = "Choisir un groupe...";
 selectGroupe.appendChild(optDefaut);
 
 Object.keys(LABELS)
@@ -613,6 +768,7 @@ selectGroupe.onchange = function () {
   } else {
     etat.musicien = null;
     etat.noeudClic = null;
+    etat.lienClicIds = null;
     network.unselectAll();
     fermerPanneau();
     rafraichir();
@@ -629,13 +785,17 @@ panneau.style.cssText = "overflow:auto;display:none;background:rgba(20,20,20,0.9
   "box-shadow:0 2px 6px rgba(0,0,0,.6)";
 contenuGauche.appendChild(panneau);
 
-function fermerPanneau() { panneau.style.display = "none"; panneau.innerHTML = ""; }
+function fermerPanneau() {
+  panneau.style.display = "none";
+  panneau.innerHTML = "";
+  etat.lienClicIds = null;
+}
 
 function sousTitre(texte, marge) {
-  var t = document.createElement("div");
-  t.style.cssText = "font-weight:bold;color:#cccccc;margin:" + marge + "px 0 6px";
-  t.textContent = texte;
-  panneau.appendChild(t);
+  var elem = document.createElement("div");
+  elem.style.cssText = "font-weight:bold;color:#cccccc;margin:" + marge + "px 0 6px";
+  elem.textContent = texte;
+  panneau.appendChild(elem);
 }
 function creerBouton(texte, actif, fn) {
   var b = document.createElement("button");
@@ -655,13 +815,14 @@ function basculerMusicien(aid, redessiner) {
 
 // Boîte d'un lien : musiciens qui relient les deux groupes
 function afficherPanneauLien(ids) {
+  etat.lienClicIds = ids;
   basculerPanneau(true);
   panneau.innerHTML = "";
-  sousTitre(ids.length > 1 ? "Musiciens de ce lien :" : "Musicien :", 0);
+  sousTitre(ids.length > 1 ? t("musiciensLien") : t("musicienSing"), 0);
   ids.forEach(function (aid) {
     var a = ARTISTES[aid];
     if (!a) return;
-    creerBouton(a.nom + " (" + pl(a.noeuds.length, "groupe") + ")", etat.musicien === aid,
+    creerBouton(a.nom + " (" + plGroupe(a.noeuds.length) + ")", etat.musicien === aid,
                 function () { basculerMusicien(aid, function () { afficherPanneauLien(ids); }); });
   });
   panneau.style.display = "block";
@@ -670,6 +831,7 @@ function afficherPanneauLien(ids) {
 // Boîte d'une bulle : groupes liés et musiciens partagés
 function selectionnerNoeud(id) {
   etat.musicien = null;
+  etat.lienClicIds = null;
   etat.noeudClic = id;
   selectGroupe.value = id;
   network.selectNodes([id]);
@@ -682,10 +844,10 @@ function afficherPanneauNoeud(nid) {
   basculerPanneau(true);
   var info = INFOS[nid];
   panneau.innerHTML = "";
-  var t = document.createElement("div");
-  t.style.cssText = "font-weight:bold;font-size:16px;color:#ffffff";
-  t.textContent = LABELS[nid];
-  panneau.appendChild(t);
+  var titre = document.createElement("div");
+  titre.style.cssText = "font-weight:bold;font-size:16px;color:#ffffff";
+  titre.textContent = LABELS[nid];
+  panneau.appendChild(titre);
 
   // 1. Logo Metal Archives
   if (LOGOS[nid]) {
@@ -699,19 +861,19 @@ function afficherPanneauNoeud(nid) {
   // 2. Bouton Play (ouvre ou change la vidéo uniquement au clic)
   if ((VIDEOS[nid] || []).length > 0) {
     var btnPlay = document.createElement("button");
-    btnPlay.textContent = "▶ Écouter";
+    btnPlay.textContent = t("ecouter");
     btnPlay.style.cssText = "display:block;width:100%;margin:8px 0;padding:6px 10px;" +
       "cursor:pointer;border-radius:4px;font-weight:bold;color:#ffffff;" +
       "background:#8b0000;border:1px solid #ff4444;text-align:center;" +
       "overflow:hidden;text-overflow:ellipsis;white-space:nowrap;";
-    btnPlay.onclick = function () { chargerVideoGroupe(nid, btnPlay); };
+    btnPlay.onclick = function () { chargerVideoGroupe(nid); };
     panneau.appendChild(btnPlay);
   }
 
   // 3. Reste des informations (groupes liés / musiciens)
   if (!info.voisins.length) {
     if (info.membres && info.membres.length) {
-      sousTitre(info.membres.length > 1 ? "Musiciens :" : "Musicien :", 8);
+      sousTitre(info.membres.length > 1 ? t("musiciensPlur") : t("musicienSing"), 8);
       info.membres.forEach(function (nom) {
         var m = document.createElement("div");
         m.style.cssText = "padding:3px 0;color:#eeeeee";
@@ -721,37 +883,319 @@ function afficherPanneauNoeud(nid) {
     }
     var v = document.createElement("div");
     v.style.cssText = "margin-top:6px;color:#999999;font-size:12px";
-    v.textContent = "Aucun musicien en commun avec un autre groupe.";
+    v.textContent = t("aucunCommun");
     panneau.appendChild(v);
   } else {
-    sousTitre("Groupes liés (musiciens en commun) :", 8);
+    sousTitre(t("groupesLies"), 8);
     info.voisins.forEach(function (x) {
       creerBouton(LABELS[x[0]] + " (" + x[1] + ")", false,
                   function () { selectionnerNoeud(x[0]); });
     });
-    sousTitre("Musiciens présents dans plusieurs groupes :", 8);
+    sousTitre(t("musiciensPlusieurs"), 8);
     info.artistes.forEach(function (aid) {
       var a = ARTISTES[aid];
-      creerBouton(a.nom + " (" + pl(a.noeuds.length, "groupe") + ")", etat.musicien === aid,
+      creerBouton(a.nom + " (" + plGroupe(a.noeuds.length) + ")", etat.musicien === aid,
                   function () { basculerMusicien(aid, function () { afficherPanneauNoeud(nid); }); });
     });
   }
   panneau.style.display = "block";
 }
 
+// --- Conteneur flottant repliable en bas ---
+var conteneurBas = document.createElement("div");
+conteneurBas.id = "conteneur-bas";
+conteneurBas.style.cssText = "position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:10;" +
+  "display:flex;flex-direction:column;align-items:center;gap:6px;max-width:calc(100vw - 24px);";
+document.body.appendChild(conteneurBas);
+
+// Bouton flèche au-dessus de la barre (comme le bouton latéral à gauche)
+var basOuvert = true;
+var btnPlierBas = document.createElement("button");
+btnPlierBas.textContent = "⌄";
+btnPlierBas.style.cssText = "width:36px;height:26px;cursor:pointer;" +
+  "background:rgba(20,20,20,0.9);color:#ffffff;border:1px solid #555;" +
+  "border-radius:6px;font:bold 18px/1 sans-serif;display:flex;" +
+  "align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.6);";
+conteneurBas.appendChild(btnPlierBas);
+
+// Barre contenant les contrôles
+var barreBas = document.createElement("div");
+barreBas.style.cssText = "display:flex;flex-direction:column;align-items:center;gap:8px;" +
+  "background:rgba(20,20,20,0.92);color:#ffffff;border:1px solid #444;" +
+  "border-radius:6px;padding:7px 12px;font:13px sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.6);" +
+  "max-height:220px;overflow:hidden;transition:max-height 0.25s ease, opacity 0.2s ease, padding 0.25s ease;opacity:1;";
+conteneurBas.appendChild(barreBas);
+
+function basculerPanneauBas(forcerOuvert) {
+  basOuvert = (typeof forcerOuvert === "boolean") ? forcerOuvert : !basOuvert;
+  if (basOuvert) {
+    barreBas.style.maxHeight = "220px";
+    barreBas.style.padding = "7px 12px";
+    barreBas.style.opacity = "1";
+    barreBas.style.borderWidth = "1px";
+    barreBas.style.pointerEvents = "auto";
+    btnPlierBas.textContent = "⌄";
+    btnPlierBas.title = t("masquerReglages");
+  } else {
+    barreBas.style.maxHeight = "0px";
+    barreBas.style.padding = "0px 12px";
+    barreBas.style.opacity = "0";
+    barreBas.style.borderWidth = "0px";
+    barreBas.style.pointerEvents = "none";
+    btnPlierBas.textContent = "⌃";
+    btnPlierBas.title = t("afficherReglages");
+  }
+}
+btnPlierBas.onclick = function () { basculerPanneauBas(); };
+
+// Texte à gauche, case / sélecteur à droite
+function ajouterControle(parent, inputEl) {
+  var wrap = document.createElement("label");
+  wrap.style.cssText = "display:flex;align-items:center;gap:5px;cursor:pointer;white-space:nowrap;";
+  var spanTxt = document.createElement("span");
+  wrap.appendChild(spanTxt);
+  wrap.appendChild(inputEl);
+  parent.appendChild(wrap);
+  return spanTxt;
+}
+
+// Deux lignes de réglages
+function creerLigne() {
+  var l = document.createElement("div");
+  l.style.cssText = "display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;";
+  barreBas.appendChild(l);
+  return l;
+}
+var ligne1 = creerLigne();   // Zoom auto - Noms des groupes - Noms des musiciens - Bulles (%)
+var ligne2 = creerLigne();   // Texte groupes - Texte musiciens - Seuil noms (px)
+
+// 1. Case à cocher : Zoom auto
+var chkAuto = document.createElement("input");
+chkAuto.type = "checkbox";
+chkAuto.checked = cfg.autoZoom;
+chkAuto.onchange = function () {
+  cfg.autoZoom = this.checked;
+  rafraichir();
+};
+var lblZoomAuto = ajouterControle(ligne1, chkAuto);
+
+// 2. Case à cocher : Noms des groupes sur les bulles
+var chkNomsGroupes = document.createElement("input");
+chkNomsGroupes.type = "checkbox";
+chkNomsGroupes.checked = cfg.afficherNomsGroupes;
+chkNomsGroupes.onchange = function () {
+  cfg.afficherNomsGroupes = this.checked;
+  rafraichir();
+};
+var lblNomsGroupes = ajouterControle(ligne1, chkNomsGroupes);
+
+// 3. Case à cocher : afficher les noms des musiciens sur les liens
+var chkNomsMusiciens = document.createElement("input");
+chkNomsMusiciens.type = "checkbox";
+chkNomsMusiciens.checked = cfg.afficherNomsMusiciens;
+chkNomsMusiciens.onchange = function () {
+  cfg.afficherNomsMusiciens = this.checked;
+  rafraichir();
+};
+var lblNomsMusiciens = ajouterControle(ligne1, chkNomsMusiciens);
+
+// 4. Sélecteur : taille des bulles (%)
+var inpBulle = document.createElement("input");
+inpBulle.type = "number";
+inpBulle.value = 100;
+inpBulle.min = 20;
+inpBulle.max = 300;
+inpBulle.step = 10;
+inpBulle.style.cssText = "width:52px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
+inpBulle.onchange = function () {
+  cfg.multBulle = Math.max(0.1, (parseFloat(this.value) || 100) / 100);
+  rafraichir();
+};
+var lblBulles = ajouterControle(ligne1, inpBulle);
+
+// 5. Sélecteur : taille du texte des groupes (%)
+var inpTexteGroupes = document.createElement("input");
+inpTexteGroupes.type = "number";
+inpTexteGroupes.value = 100;
+inpTexteGroupes.min = 20;
+inpTexteGroupes.max = 300;
+inpTexteGroupes.step = 10;
+inpTexteGroupes.style.cssText = "width:52px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
+inpTexteGroupes.onchange = function () {
+  cfg.multTexteGroupes = Math.max(0.1, (parseFloat(this.value) || 100) / 100);
+  rafraichir();
+};
+var lblTexteGroupes = ajouterControle(ligne2, inpTexteGroupes);
+
+// 6. Sélecteur : taille du texte des musiciens (%)
+var inpTexteMusiciens = document.createElement("input");
+inpTexteMusiciens.type = "number";
+inpTexteMusiciens.value = 100;
+inpTexteMusiciens.min = 20;
+inpTexteMusiciens.max = 300;
+inpTexteMusiciens.step = 10;
+inpTexteMusiciens.style.cssText = "width:52px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
+inpTexteMusiciens.onchange = function () {
+  cfg.multTexteMusiciens = Math.max(0.1, (parseFloat(this.value) || 100) / 100);
+  rafraichir();
+};
+var lblTexteMusiciens = ajouterControle(ligne2, inpTexteMusiciens);
+
+// 7. Sélecteur : seuil d'apparition des noms (px)
+var inpSeuil = document.createElement("input");
+inpSeuil.type = "number";
+inpSeuil.value = SEUIL;
+inpSeuil.min = 0;
+inpSeuil.max = 100;
+inpSeuil.step = 2;
+inpSeuil.style.cssText = "width:48px;background:#1e1e1e;color:#fff;border:1px solid #555;border-radius:4px;padding:2px 4px;";
+inpSeuil.onchange = function () {
+  cfg.seuilTexte = Math.max(0, parseFloat(this.value) || 0);
+  rafraichir();
+};
+var lblSeuil = ajouterControle(ligne2, inpSeuil);
+
+
+// --- Infobulle logo au survol d'un groupe ---
+var infobulleLogo = document.createElement("div");
+infobulleLogo.style.cssText = "position:fixed;z-index:20;display:none;pointer-events:none;" +
+  "background:rgba(15,15,15,0.92);border:1px solid #555;border-radius:6px;" +
+  "padding:6px 8px;box-shadow:0 4px 12px rgba(0,0,0,0.75);";
+
+var imgInfobulle = document.createElement("img");
+imgInfobulle.style.cssText = "display:block;max-width:160px;max-height:80px;object-fit:contain;";
+imgInfobulle.onerror = function () { infobulleLogo.style.display = "none"; };
+infobulleLogo.appendChild(imgInfobulle);
+document.body.appendChild(infobulleLogo);
+
+function afficherInfobulleLogo(nid, evt) {
+  var url = LOGOS[nid];
+  if (!url) {
+    infobulleLogo.style.display = "none";
+    return;
+  }
+  if (imgInfobulle.src !== url) imgInfobulle.src = url;
+  infobulleLogo.style.display = "block";
+  if (evt) placerInfobulleLogo(evt);
+}
+
+function placerInfobulleLogo(evt) {
+  if (infobulleLogo.style.display === "none") return;
+  var x = evt.clientX + 14;
+  var y = evt.clientY - 14;
+  // Empêche l'infobulle de sortir de l'écran à droite ou en bas
+  var rect = infobulleLogo.getBoundingClientRect();
+  if (x + rect.width > window.innerWidth - 10) x = evt.clientX - rect.width - 14;
+  if (y + rect.height > window.innerHeight - 10) y = window.innerHeight - rect.height - 10;
+  if (y < 10) y = 10;
+  infobulleLogo.style.left = x + "px";
+  infobulleLogo.style.top = y + "px";
+}
+
+document.addEventListener("mousemove", function (e) {
+  if (etat.survolNoeud !== null) placerInfobulleLogo(e);
+});
+
+// --- Signature / Lien en bas à droite ---
+var lienAuteur = document.createElement("a");
+lienAuteur.id = "lien-auteur";
+lienAuteur.href = "https://linktr.ee/lukanoos";
+lienAuteur.target = "_blank";
+lienAuteur.rel = "noopener noreferrer";
+lienAuteur.textContent = "LukaNoos (2026)";
+lienAuteur.style.cssText = "position:fixed;bottom:12px;right:12px;z-index:10;" +
+  "background:rgba(20,20,20,0.85);color:#cccccc;border:1px solid #444;" +
+  "border-radius:6px;padding:5px 10px;font:12px sans-serif;text-decoration:none;" +
+  "box-shadow:0 2px 6px rgba(0,0,0,.6);transition:color 0.2s, border-color 0.2s;";
+lienAuteur.onmouseenter = function () {
+  this.style.color = "#ffffff";
+  this.style.borderColor = "#777";
+};
+lienAuteur.onmouseleave = function () {
+  this.style.color = "#cccccc";
+  this.style.borderColor = "#444";
+};
+document.body.appendChild(lienAuteur);
+
+// --- Adaptation automatique sur mobile ---
+var styleMobile = document.createElement("style");
+styleMobile.textContent =
+  "@media (max-width: 768px) {" +
+  "  #lien-auteur {" +
+  "    bottom: 8px !important;" +
+  "    right: 8px !important;" +
+  "    font-size: 11px !important;" +
+  "    padding: 4px 8px !important;" +
+  "  }" +
+  "  #conteneur-bas {" +
+  "    bottom: 40px !important;" +
+  "    width: calc(100vw - 16px) !important;" +
+  "    max-width: none !important;" +
+  "  }" +
+  "  #conteneur-bas > div {" +
+  "    gap: 8px !important;" +
+  "    padding: 6px 8px !important;" +
+  "    font-size: 12px !important;" +
+  "  }" +
+  "}";
+document.head.appendChild(styleMobile);
+
+// --- Application de la langue ---
+function appliquerLangue(nouvelleLangue) {
+  lang = nouvelleLangue;
+
+  btnFr.style.color = (lang === "fr") ? "#ffffff" : "#888888";
+  btnFr.style.fontWeight = (lang === "fr") ? "bold" : "normal";
+  btnEn.style.color = (lang === "en") ? "#ffffff" : "#888888";
+  btnEn.style.fontWeight = (lang === "en") ? "bold" : "normal";
+
+  optDefaut.textContent = t("choisirGroupe");
+  btnPlier.title = panneauOuvert ? t("masquerPanneau") : t("afficherPanneau");
+  btnPlierBas.title = basOuvert ? t("masquerReglages") : t("afficherReglages");
+
+  btnAleaYT.title = t("autreVideo");
+  btnFermerYT.title = t("fermerLecteur");
+  if (etat.ytNoeud !== null) {
+    titreYT.textContent = t("ecouterTitre") + LABELS[etat.ytNoeud];
+  }
+
+  lblZoomAuto.textContent = t("zoomAuto");
+  lblNomsGroupes.textContent = t("nomsGroupes");
+  lblBulles.textContent = t("bulles");
+  lblTexteGroupes.textContent = t("texteGroupes");
+  lblTexteMusiciens.textContent = t("texteMusiciens");
+  lblSeuil.textContent = t("seuilNoms");
+  lblNomsMusiciens.textContent = t("nomsMusiciens");
+
+  // Met à jour le panneau de gauche s'il est actuellement ouvert
+  if (etat.noeudClic !== null) {
+    afficherPanneauNoeud(etat.noeudClic);
+  } else if (etat.lienClicIds !== null) {
+    afficherPanneauLien(etat.lienClicIds);
+  }
+}
+
+btnFr.onclick = function () { appliquerLangue("fr"); };
+btnEn.onclick = function () { appliquerLangue("en"); };
+appliquerLangue(lang);
 
 // --- Événements ---
-var occupe = false;
+var timerZoom = null;
 network.on("zoom", function () {
-  if (occupe) return;
-  occupe = true;
-  requestAnimationFrame(function () {
-    rafraichir();
-    occupe = false;
-  });
+  if (!cfg.autoZoom) return;
+  clearTimeout(timerZoom);
+  timerZoom = setTimeout(rafraichir, 70);
 });
-network.on("hoverNode", function (p) { etat.survolNoeud = p.node; rafraichir(); });
-network.on("blurNode", function () { etat.survolNoeud = null; rafraichir(); });
+network.on("hoverNode", function (p) {
+  etat.survolNoeud = p.node;
+  afficherInfobulleLogo(p.node, p.event && p.event.srcEvent);
+  rafraichir();
+});
+network.on("blurNode", function () {
+  etat.survolNoeud = null;
+  infobulleLogo.style.display = "none";
+  rafraichir();
+});
 network.on("hoverEdge", function (p) { etat.survolLien = p.edge; rafraichir(); });
 network.on("blurEdge", function () { etat.survolLien = null; rafraichir(); });
 network.on("click", function (p) {
@@ -772,7 +1216,7 @@ network.on("click", function (p) {
 // Vue de départ : cadre automatiquement l'ensemble du réseau
 network.fit({animation: false});
 Z0 = network.getScale();
-majNoeuds();
+rafraichir();
 
 // Redessine une fois les polices chargées
 if (document.fonts && document.fonts.load) {
@@ -780,5 +1224,6 @@ if (document.fonts && document.fonts.load) {
     .then(function () { network.redraw(); });
 }
 </script>
+
 </body>
 </html>
