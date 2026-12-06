@@ -1227,6 +1227,12 @@ infobulleLogo.appendChild(imgInfobulle);
 document.body.appendChild(infobulleLogo);
 
 function afficherInfobulleLogo(nid, evt) {
+  // Désactive l'infobulle sur écrans tactiles / mobiles
+  if (window.matchMedia("(pointer: coarse)").matches || window.innerWidth <= 768) {
+    infobulleLogo.style.display = "none";
+    return;
+  }
+
   var url = LOGOS[nid];
   if (!url) {
     infobulleLogo.style.display = "none";
