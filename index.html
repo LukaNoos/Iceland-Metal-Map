@@ -411,8 +411,8 @@ var I18N = {
     lineupActuels: "Actuels",
     lineupPasses: "Passés",
     lineupLive: "Live",
-    lineupCaseLabel: "Autres membres",
-    lineupCaseInfo: "Afficher les liens créés par les autres membres (Passés / Live) : en orange (passés) et en bleu (live) sur la carte. Décocher pour les masquer.",
+    lineupBouton: "Line up complets",
+    lineupCaseInfo: "Afficher/masquer les autres membres : Passés (orange) / Live (bleu)",
     present: "présent",
     habitants: "habitants",
     sourceWiki: "Source : Wikipédia"
@@ -446,8 +446,8 @@ var I18N = {
     lineupActuels: "Current",
     lineupPasses: "Past",
     lineupLive: "Live",
-    lineupCaseLabel: "Other members",
-    lineupCaseInfo: "Show links created by other members (Past / Live): orange (past) and blue (live) on the map. Untick to hide them.",
+    lineupBouton: "Full line-ups",
+    lineupCaseInfo: "Show/hive other members : Past (orange) / Live (blue)",
     present: "present",
     habitants: "inhabitants",
     sourceWiki: "Source: Wikipedia"
@@ -1182,26 +1182,6 @@ function creerLineup(nid, info) {
   titreLU.textContent = t("lineupComplet");
   entete.appendChild(titreLU);
 
-  {
-    var lab = document.createElement("label");
-    lab.title = t("lineupCaseInfo");
-    lab.style.cssText = "display:flex;align-items:center;gap:4px;font-size:11px;" +
-      "color:#bbbbbb;cursor:pointer;user-select:none;";
-    var cb = document.createElement("input");
-    cb.type = "checkbox";
-    cb.checked = cfg.afficherLiensNonActuels;
-    cb.style.cssText = "margin:0;accent-color:#f5c607;cursor:pointer;";
-    cb.onchange = function () {
-      cfg.afficherLiensNonActuels = cb.checked;
-      rafraichir();
-      var haut = panneau.scrollTop;
-      afficherPanneauNoeud(nid);
-      panneau.scrollTop = haut;
-    };
-    lab.appendChild(cb);
-    lab.appendChild(document.createTextNode(t("lineupCaseLabel")));
-    entete.appendChild(lab);
-  }
   bloc.appendChild(entete);
 
   cats.forEach(function (c) {
@@ -1381,7 +1361,19 @@ var lblNomsMusiciens = creerBoutonOption(cfg.afficherNomsMusiciens, function () 
 });
 ligne1.appendChild(lblNomsMusiciens);
 
-// 4. Curseur : Taille des bulles (%)
+// 4. Bouton : Line up complets (liens des membres Passés / Live sur la carte)
+var lblLineup = creerBoutonOption(cfg.afficherLiensNonActuels, function () {
+  cfg.afficherLiensNonActuels = !cfg.afficherLiensNonActuels;
+  if (etat.noeudClic !== null) {
+    var haut = panneau.scrollTop;
+    afficherPanneauNoeud(etat.noeudClic);
+    panneau.scrollTop = haut;
+  }
+  return cfg.afficherLiensNonActuels;
+});
+ligne1.appendChild(lblLineup);
+
+// 5. Curseur : Taille des bulles (%)
 var lblBulles = creerCurseur(ligne2, 20, 250, 10, 100, "%", function (v) {
   cfg.multBulle = v / 100;
 });
@@ -1515,6 +1507,8 @@ function appliquerLangue(nouvelleLangue) {
   lblTexteMusiciens.textContent = t("texteMusiciens");
   lblSeuil.textContent = t("seuilNoms");
   lblNomsMusiciens.textContent = t("nomsMusiciens");
+  lblLineup.textContent = t("lineupBouton");
+  lblLineup.title = t("lineupCaseInfo");
 
   // Met à jour le panneau de gauche s'il est actuellement ouvert
   if (etat.noeudClic !== null) {
